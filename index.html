@@ -1,326 +1,296 @@
 <!DOCTYPE html>
-<html data-bs-theme="light" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Sai Herng Portfolio</title>
-    <link rel="canonical" href="https://www.saiherng.tech/">
-    <meta property="og:url" content="https://www.saiherng.tech/">
-    <meta property="og:type" content="website">
-    <meta name="description" content="This is Sai Herng's Portfolio">
-    <script type="application/ld+json">
-        {
-            "@context": "http://schema.org",
-            "@type": "WebSite",
-            "name": "Sai Herng Portfolio",
-            "url": "https://www.saiherng.tech"
-        }
-    </script>
-    <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css?h=4ff8123420b2d50a7296ad80ffb8200a">
-    <link rel="stylesheet" href="/assets/css/Source%20Sans%20Pro.css?h=bdf4af5853c291b80a369ae48f0c74c8">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-    <link rel="stylesheet" href="/assets/css/Footer-Dark-Multi-Column-icons.css?h=befd8a398792e305b7ffd4a176b5b585">
-    <link rel="stylesheet" href="/assets/css/Projects-Grid-images.css?h=18ba11f3df7c14ffe0532ec9bc3295eb">
-    <link rel="stylesheet" href="/assets/css/styles.css?h=96f6ed90f6c1f4c586795e5d59904484">
+<meta charset="utf-8">
+<title>Sai Herng portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for a software and QA engineer. Opens on an illustrated canyon at dusk with a portrait standing on the rocks, then work experience with key figures, ten projects with screenshots and links, tools, and contact details with a copy-email button.">
+<meta name="description" content="Sai Herng is a software engineer and QA engineer who builds web applications and automated tests.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1720);--ink:light-dark(#15212e,#eef3f8);--soft:light-dark(#4b5968,#aebccb);--line:light-dark(#d5dce3,#2b3947);--coral:light-dark(#d6331d,#ff7a62);--night:#15212e;--sky:#a9d0f2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Black",sans-serif;font-stretch:115%;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+p{margin:0;max-width:64ch}
+a{color:inherit;text-underline-offset:4px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:2px solid currentColor;font:600 16px "Instrument Sans",system-ui,sans-serif;text-decoration:none;background:none;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-
 <body>
-    <header class="d-flex flex-column justify-content-between" id="header" style="background: #f4f4f4;min-height: 100dvh;height: auto;">
-        <div class="container mb-0 pb-1" data-aos="fade" data-aos-duration="450" style="background: #f4f4f4;min-height: 50px;">
-            <nav class="navbar navbar-expand-md mb-5 py-3 py-md-4 py-xl-5" style="font-size: 20px;">
-                <div class="container-fluid"><a class="navbar-brand" href="#">
-                        <h1 style="font-weight: bold;color: var(--bs-emphasis-color);">Portfolio</h1>
-                    </a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navcol"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
-                    <div class="collapse navbar-collapse d-md-flex d-xl-flex justify-content-md-end justify-content-lg-end justify-content-xl-end" id="navcol" style="background: #f4f4f4;">
-                        <ul class="navbar-nav text-end" style="background: #f4f4f4;">
-                            <li class="nav-item"></li>
-                            <li class="nav-item"><a class="nav-link text-uppercase" href="#experiences">experiences</a></li>
-                            <li class="nav-item"><a class="nav-link text-uppercase" href="#projects">Projects</a></li>
-                            <li class="nav-item"><a class="btn btn-success btn-lg ms-xxl-4 px-xl-4 mx-xxl-0" role="button" style="border-radius: 30px;" href="#contact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
-                                        <path d="M160 368c26.5 0 48 21.5 48 48l0 16 72.5-54.4c8.3-6.2 18.4-9.6 28.8-9.6L448 368c8.8 0 16-7.2 16-16l0-288c0-8.8-7.2-16-16-16L64 48c-8.8 0-16 7.2-16 16l0 288c0 8.8 7.2 16 16 16l96 0zm48 124l-.2 .2-5.1 3.8-17.1 12.8c-4.8 3.6-11.3 4.2-16.8 1.5s-8.8-8.2-8.8-14.3l0-21.3 0-6.4 0-.3 0-4 0-48-48 0-48 0c-35.3 0-64-28.7-64-64L0 64C0 28.7 28.7 0 64 0L448 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64l-138.7 0L208 492z"></path>
-                                    </svg>&nbsp; Contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-        </div>
-        <div class="container d-flex ps-xl-0" style="background: #f4f4f4;">
-            <div class="row gy-4 gy-md-0 d-flex d-xl-flex align-items-xl-center mx-xl-4 px-xl-0 my-xl-5 py-xl-0">
-                <div class="col-md-6 text-start mx-xl-0 px-xl-0 px-xxl-0">
-                    <div>
-                        <h1 class="display-3 text-uppercase fw-bold text-center text-sm-start text-md-start text-lg-start text-xl-start text-xxl-start" data-aos="fade-right" style="color: var(--bs-emphasis-color);"><span style="font-weight: normal !important;">Hello!&nbsp;</span><br><span style="font-weight: bold;">i am Sai Herng,</span></h1>
-                        <h2 class="text-center text-sm-start text-md-start text-lg-start text-xl-start text-xxl-start" data-aos="fade-right" data-aos-delay="50" style="color: var(--bs-form-valid-border-color);">a Software Engineer / QA Engineer .</h2>
-                        <p class="lead text-center text-sm-start text-md-start text-lg-start text-xl-start text-xxl-start my-3 py-xl-2" data-aos="fade-right" data-aos-duration="100">Reliable and highly motivated individual seeking new learning opportunities. Eager to leverage testing and development skills to contribute to high-quality software solutions. Passionate about problem-solving, enhancing software quality, and improving the development process.</p>
-                    </div>
-                    <div class="d-flex d-md-flex justify-content-center justify-content-sm-start" data-aos="fade-up" data-aos-delay="150"><a class="btn btn-outline-success btn-lg" role="button" style="border-radius: 15px;" href="#contact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->
-                                <path d="M160 368c26.5 0 48 21.5 48 48l0 16 72.5-54.4c8.3-6.2 18.4-9.6 28.8-9.6L448 368c8.8 0 16-7.2 16-16l0-288c0-8.8-7.2-16-16-16L64 48c-8.8 0-16 7.2-16 16l0 288c0 8.8 7.2 16 16 16l96 0zm48 124l-.2 .2-5.1 3.8-17.1 12.8c-4.8 3.6-11.3 4.2-16.8 1.5s-8.8-8.2-8.8-14.3l0-21.3 0-6.4 0-.3 0-4 0-48-48 0-48 0c-35.3 0-64-28.7-64-64L0 64C0 28.7 28.7 0 64 0L448 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64l-138.7 0L208 492z"></path>
-                            </svg>&nbsp;Contact Me</a></div>
-                </div>
-                <div class="col d-md-flex d-xl-flex justify-content-md-center align-items-md-center justify-content-xl-center px-xl-0" style="object-fit: cover;overflow: hidden;">
-                    <div><img class="img-fluid rounded" data-aos="fade" data-aos-duration="400" data-aos-delay="100" src="/assets/img/Untitled-1-1.webp?h=bf5c25f6a8a14f989ea4571878b0ada2" loading="lazy"></div>
-                </div>
-            </div>
-        </div>
-        <div class="py-3 arrow" style="text-align: center;height: auto;"><a href="#clients"><svg class="bi bi-arrow-down-square mt-xl-0 pt-xl-1 mb-xl-4 pb-xl-0 my-xxl-5 py-xxl-0" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" data-aos="fade" id="arrow-3" style="font-size: 40px;color: var(--bs-emphasis-color);">
-                    <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 2.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"></path>
-                </svg></a></div>
-    </header>
-    <section class="d-flex flex-column mt-0 pt-3" id="experiences"><!-- Start: Features Large Icons -->
-        <div class="container py-4 py-xl-5">
-            <h1 class="display-3 fw-bold" data-aos="fade-up" data-aos-duration="450" style="text-align: center;">Work Experiences</h1>
-            <p class="lead fw-normal text-success w-lg-50" data-aos="fade-up" data-aos-duration="450" data-aos-delay="100" style="text-align: center;">Previous Professional Job Experiences</p>
-        </div><!-- End: Features Large Icons --><!-- Start: 1 Row 2 Columns -->
-        <div class="container px-4">
-            <div class="row g-0 justify-content-center">
-                <div class="col-md-10 col-lg-12 col-xl-9 col-xxl-9 ps-xl-5 ms-xxl-5 ps-xxl-5 mt-xl-3 py-4 py-xl-0" data-aos="fade-up" data-aos-duration="450" data-aos-delay="100">
-                    <h3 class="fw-semibold text-dark mb-xxl-3" style="font-weight: bold;">Software Test Engineer</h3>
-                    <div class="mb-xxl-0 pb-xxl-2">
-                        <div class="row d-flex flex-row flex-sm-column flex-md-column flex-lg-row flex-xl-row flex-xxl-row py-3 py-lg-0">
-                            <div class="col-2" style="width: 160px;">
-                                <h5 class="d-xxl-flex align-items-xxl-center"><svg class="bi bi-buildings" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="font-size: 20px;">
-                                        <path d="M14.763.075A.5.5 0 0 1 15 .5v15a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V14h-1v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V10a.5.5 0 0 1 .342-.474L6 7.64V4.5a.5.5 0 0 1 .276-.447l8-4a.5.5 0 0 1 .487.022M6 8.694 1 10.36V15h5zM7 15h2v-1.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5V15h2V1.309l-7 3.5z"></path>
-                                        <path d="M2 11h1v1H2zm2 0h1v1H4zm-2 2h1v1H2zm2 0h1v1H4zm4-4h1v1H8zm2 0h1v1h-1zm-2 2h1v1H8zm2 0h1v1h-1zm2-2h1v1h-1zm0 2h1v1h-1zM8 7h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zM8 5h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zm0-2h1v1h-1z"></path>
-                                    </svg>&nbsp;Sciplay Corp.</h5>
-                            </div>
-                            <div class="col-2 col-xxl-2" style="width: 170px;">
-                                <h5 class="d-xxl-flex justify-content-xxl-start align-items-xxl-center ms-xxl-0 ps-xxl-0"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 20 20" fill="none" style="font-size: 20px;">
 
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M5.05025 4.05025C7.78392 1.31658 12.2161 1.31658 14.9497 4.05025C17.6834 6.78392 17.6834 11.2161 14.9497 13.9497L10 18.8995L5.05025 13.9497C2.31658 11.2161 2.31658 6.78392 5.05025 4.05025ZM10 11C11.1046 11 12 10.1046 12 9C12 7.89543 11.1046 7 10 7C8.89543 7 8 7.89543 8 9C8 10.1046 8.89543 11 10 11Z" fill="currentColor"></path>
-                                    </svg>&nbsp;Cedar Falls, IA</h5>
-                            </div>
-                            <div class="col-3 col-xxl-3" style="width: 233px;">
-                                <h5 class="d-xxl-flex align-items-xxl-center ms-xxl-0"><svg class="bi bi-calendar3" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="font-size: 20px;">
-                                        <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2M1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857z"></path>
-                                        <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2m3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"></path>
-                                    </svg>&nbsp;Feb 2019 - Aug 2021</h5>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="lead">▪ Led QA efforts across cross-functional teams, creating and optimizing test plans to ensure complete coverage of functional, regression, integration, and performance test cases aligned with all project requirements.<br><br>▪Identified and logged over 800 software bugs using Jira, including numerous high and critical severity issues.<br><br>▪&nbsp;Validated end-to-end systems across multiple microservices including game engine services, payment gateways,&nbsp;messaging and notification services, game analytics and user authentication services etc.<br><br>▪ Integrated Selenium WebDriver across multiple projects, reducing manual test time by 35%.<br><br>▪ Conducted API testing and network traffic analysis using Charles Proxy and Postman to validate responses, optimize performance, and ensure the reliability and security of backend services.</p>
-                </div>
-            </div>
-        </div><!-- End: 1 Row 2 Columns -->
-        <div class="arrow" style="text-align: center;"><a href="#projects"><svg class="bi bi-arrow-down-square mt-xl-0 pt-xl-1 mb-xl-4 pb-xl-0 my-xxl-5 py-xxl-0" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" data-aos="fade" id="arrow-1" style="font-size: 40px;color: var(--bs-emphasis-color);">
-                    <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 2.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"></path>
-                </svg></a></div>
-    </section><!-- Start: #clients -->
-    <section class="pt-xl-5" id="projects"><!-- Start: Projects Grid -->
-        <div class="container pt-5 pt-xl-0 py-4 py-xl-5">
-            <div class="row mb-5" data-aos="fade-up" data-aos-duration="450">
-                <div class="col-md-8 col-xl-6 text-center mx-auto">
-                    <h1 class="display-3 fw-bold">My Projects</h1>
-                    <p class="lead fw-normal text-success mb-0 w-lg-50">Check out the projects I built&nbsp;</p>
-                </div>
-            </div>
-            <div class="row gx-5 gy-5 row-cols-3 row-cols-sm-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-3 row-cols-xxl-3 text-start d-flex justify-content-start mt-0" data-aos="fade-up" data-aos-duration="450">
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/8da1edb2-5c2f-409b-ab96-eef352db26b4.webp?h=d27013aeb59b797a121dda0fbdfa6259" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Lu Cosmetics</h3>
-                            <h4>https://receivables-app.vercel.app/</h4>
-                            <p class="lead" style="/*font-size: 18px;*/"><strong>Developed a receivables management app</strong> using <strong>Next.js, React, Tailwind CSS and PostgreSQL on Supabase</strong>, streamlining invoice tracking and payment collection; reduced manual reconciliation time by 45<strong>%</strong> and improved cash flow visibility, enabling faster decision-making for finance teams.<br><br></p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-dark btn-lg disabled ms-xl-0" role="button" style="border-radius: 15px;" target="_blank"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a><a class="btn btn-success btn-lg ms-3 ms-xl-2" role="button" style="border-radius: 15px;background: var(--bs-green);" href="https://receivables-app.vercel.app/" target="_blank"><svg class="bi bi-globe-central-south-asia" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.882 1.731a.48.48 0 0 0 .14.291.487.487 0 0 1-.126.78l-.291.146a.7.7 0 0 0-.188.135l-.48.48a1 1 0 0 1-1.023.242l-.02-.007a1 1 0 0 0-.462-.04 7 7 0 0 1 2.45-2.027m-3 9.674.86-.216a1 1 0 0 0 .758-.97v-.184a1 1 0 0 1 .445-.832l.04-.026a1 1 0 0 0 .152-1.54L3.121 6.621a.414.414 0 0 1 .542-.624l1.09.818a.5.5 0 0 0 .523.047.5.5 0 0 1 .724.447v.455a.8.8 0 0 0 .131.433l.795 1.192a1 1 0 0 1 .116.238l.73 2.19a1 1 0 0 0 .949.683h.058a1 1 0 0 0 .949-.684l.73-2.189a1 1 0 0 1 .116-.238l.791-1.187A.45.45 0 0 1 11.743 8c.16 0 .306.084.392.218.557.875 1.63 2.282 2.365 2.282l.04-.001a7.003 7.003 0 0 1-12.658.905Z"></path>
-                            </svg>&nbsp;View Demo</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/logo1.jpg?h=dc3d80b9079854c6c38f17882b022252" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">CitySchool Education</h3>
-                            <h4>https://cityschoolmm.com</h4>
-                            <p class="lead" style="/*font-size: 18px;*/"><strong>Developed a responsive CMS website using Django Wagtail CMS and Bootstrap CSS.</strong> Implemented a Blog feature and Career application page.<br><br></p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-success btn-lg ms-3 ms-xl-2" role="button" style="border-radius: 15px;background: var(--bs-green);" href="https://www.cityschoolmm.com" target="_blank"><svg class="bi bi-globe-central-south-asia" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.882 1.731a.48.48 0 0 0 .14.291.487.487 0 0 1-.126.78l-.291.146a.7.7 0 0 0-.188.135l-.48.48a1 1 0 0 1-1.023.242l-.02-.007a1 1 0 0 0-.462-.04 7 7 0 0 1 2.45-2.027m-3 9.674.86-.216a1 1 0 0 0 .758-.97v-.184a1 1 0 0 1 .445-.832l.04-.026a1 1 0 0 0 .152-1.54L3.121 6.621a.414.414 0 0 1 .542-.624l1.09.818a.5.5 0 0 0 .523.047.5.5 0 0 1 .724.447v.455a.8.8 0 0 0 .131.433l.795 1.192a1 1 0 0 1 .116.238l.73 2.19a1 1 0 0 0 .949.683h.058a1 1 0 0 0 .949-.684l.73-2.189a1 1 0 0 1 .116-.238l.791-1.187A.45.45 0 0 1 11.743 8c.16 0 .306.084.392.218.557.875 1.63 2.282 2.365 2.282l.04-.001a7.003 7.003 0 0 1-12.658.905Z"></path>
-                            </svg>&nbsp;View Live</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-xxl-flex d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/logo-1.png?h=80f0330469b9b6715b23554bc1d6f97c" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Dental Web App</h3>
-                            <h4>https://myanmar-dental.com</h4>
-                            <p class="lead" style="/*font-size: 18px;*/"><strong>Designed a responsive dental website using Django Wagtail CMS and Bootstrap CSS.</strong> Implemented an online ordering form for custom dental supplies. Integrated online store using Reflow API.<br><br></p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-success btn-lg ms-3 ms-xl-2" role="button" style="border-radius: 15px;background: var(--bs-green);" href="https://myanmar-dental.com" target="_blank"><svg class="bi bi-globe-central-south-asia" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.882 1.731a.48.48 0 0 0 .14.291.487.487 0 0 1-.126.78l-.291.146a.7.7 0 0 0-.188.135l-.48.48a1 1 0 0 1-1.023.242l-.02-.007a1 1 0 0 0-.462-.04 7 7 0 0 1 2.45-2.027m-3 9.674.86-.216a1 1 0 0 0 .758-.97v-.184a1 1 0 0 1 .445-.832l.04-.026a1 1 0 0 0 .152-1.54L3.121 6.621a.414.414 0 0 1 .542-.624l1.09.818a.5.5 0 0 0 .523.047.5.5 0 0 1 .724.447v.455a.8.8 0 0 0 .131.433l.795 1.192a1 1 0 0 1 .116.238l.73 2.19a1 1 0 0 0 .949.683h.058a1 1 0 0 0 .949-.684l.73-2.189a1 1 0 0 1 .116-.238l.791-1.187A.45.45 0 0 1 11.743 8c.16 0 .306.084.392.218.557.875 1.63 2.282 2.365 2.282l.04-.001a7.003 7.003 0 0 1-12.658.905Z"></path>
-                            </svg>&nbsp;View Live</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-xxl-flex d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/logo.png?h=4f7059d4a477475e6ab82ac7fe05687b" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Game Database&nbsp;</h3>
-                            <h4>React, TypeScript, Vite, Chakra UI</h4>
-                            <p class="lead" style="/*font-size: 18px;*/"><span style="color: rgba(0, 0, 0, 0.9);">Developed a game directory and database to look up favorite games for on any platform. Used rawg.io API</span>&nbsp;to search for video games, genre lists and platforms. Deployed on Vercel.<br><br></p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-info btn-lg ms-xl-0" role="button" style="border-radius: 15px;" target="_blank" href="https://github.com/saiherng/gamebase"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a><a class="btn btn-success btn-lg ms-3 ms-xl-2" role="button" style="border-radius: 15px;background: var(--bs-green);" target="_blank" href="https://gamebase-sai-herng.vercel.app/"><svg class="bi bi-globe-central-south-asia" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.882 1.731a.48.48 0 0 0 .14.291.487.487 0 0 1-.126.78l-.291.146a.7.7 0 0 0-.188.135l-.48.48a1 1 0 0 1-1.023.242l-.02-.007a1 1 0 0 0-.462-.04 7 7 0 0 1 2.45-2.027m-3 9.674.86-.216a1 1 0 0 0 .758-.97v-.184a1 1 0 0 1 .445-.832l.04-.026a1 1 0 0 0 .152-1.54L3.121 6.621a.414.414 0 0 1 .542-.624l1.09.818a.5.5 0 0 0 .523.047.5.5 0 0 1 .724.447v.455a.8.8 0 0 0 .131.433l.795 1.192a1 1 0 0 1 .116.238l.73 2.19a1 1 0 0 0 .949.683h.058a1 1 0 0 0 .949-.684l.73-2.189a1 1 0 0 1 .116-.238l.791-1.187A.45.45 0 0 1 11.743 8c.16 0 .306.084.392.218.557.875 1.63 2.282 2.365 2.282l.04-.001a7.003 7.003 0 0 1-12.658.905Z"></path>
-                            </svg>&nbsp;View Live</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-xxl-flex d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/1__bJ2z2NRfTncHAv5UjUxwA.jpg?h=ad0b50930894a32640919d08a6078a80" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Project Tracker Web App</h3>
-                            <h4>Next.js, React, Tailwind CSS, Postgres</h4>
-                            <p class="lead" style="/*font-size: 18px;*/">Developed a full-stack web application using React and Next.js for tracking project issues. Implemented front-end using Tailwind CSS and Radix-UI. Utilized Prisma as ORM with Postgres. Integrated Google Sign-In OAuth for authentication.</p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-info btn-lg ms-xl-0" role="button" style="border-radius: 15px;" target="_blank" href="https://github.com/saiherng/project-tracker"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a><a class="btn btn-success btn-lg ms-3 ms-xl-2" role="button" style="border-radius: 15px;background: var(--bs-green);" href="https://project-tracker-sai-herng.vercel.app/" target="_blank"><svg class="bi bi-globe-central-south-asia" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.882 1.731a.48.48 0 0 0 .14.291.487.487 0 0 1-.126.78l-.291.146a.7.7 0 0 0-.188.135l-.48.48a1 1 0 0 1-1.023.242l-.02-.007a1 1 0 0 0-.462-.04 7 7 0 0 1 2.45-2.027m-3 9.674.86-.216a1 1 0 0 0 .758-.97v-.184a1 1 0 0 1 .445-.832l.04-.026a1 1 0 0 0 .152-1.54L3.121 6.621a.414.414 0 0 1 .542-.624l1.09.818a.5.5 0 0 0 .523.047.5.5 0 0 1 .724.447v.455a.8.8 0 0 0 .131.433l.795 1.192a1 1 0 0 1 .116.238l.73 2.19a1 1 0 0 0 .949.683h.058a1 1 0 0 0 .949-.684l.73-2.189a1 1 0 0 1 .116-.238l.791-1.187A.45.45 0 0 1 11.743 8c.16 0 .306.084.392.218.557.875 1.63 2.282 2.365 2.282l.04-.001a7.003 7.003 0 0 1-12.658.905Z"></path>
-                            </svg>&nbsp;View Live</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-xxl-flex d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/selenium-test-automation-blog-thumb.webp?h=988aaf8f24c09309ffaa241b682802c6" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Selenium Test Framework</h3>
-                            <h4>Python, PyTest, Selenium&nbsp;</h4>
-                            <p class="lead" style="/*font-size: 18px;*/">Built an automated test framework using Selenium to execute functional and non-functional tests including end-to-end, security and performance load tests.&nbsp;</p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-info btn-lg ms-xl-0" role="button" style="border-radius: 15px;" href="https://github.com/saiherng/apollo-test" target="_blank"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a></div>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between mx-0 px-3 px-xl-3">
-                    <div class="d-xxl-flex flex-column justify-content-xxl-center align-items-xxl-center" style="overflow: hidden;"><img class="img-fluid d-xxl-flex d-block fit-cover" style="height: 250px;overflow: hidden;text-align: center;" src="/assets/img/depositphotos_390446302-stock-illustration-couple-doctors-professionals-avatars-characters.jpg?h=525fb9960bd6ce09fe873c5cddf1acc8" width="356" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Medical Referral System</h3>
-                            <h4>PHP, Bootstrap, MYSQL</h4>
-                            <p class="lead" style="/*font-size: 18px;*/">Built a web application that assist doctors and healthcare providers to schedule meetups and acquire referrals. Implemented login system with secure password hash and user sessions.&nbsp;</p>
-                        </div>
-                    </div>
-                    <div class="d-flex justify-content-start justify-content-sm-start justify-content-md-start justify-content-lg-start justify-content-xl-start ms-0 ps-0 pe-0"><a class="btn btn-info btn-lg ms-xl-0" role="button" style="border-radius: 15px;" href="https://github.com/saiherng/medicalreferral" target="_blank"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a></div>
-                </div>
-                <div class="col-auto text-start d-flex flex-column justify-content-between align-items-start mx-0 px-3 px-xl-3">
-                    <div style="overflow: hidden;"><img class="img-fluid w-100 d-block fit-cover" style="height: 250px;overflow: hidden;" src="/assets/img/Machine-learning-def-.png?h=935eeddff68886fdac9f09e6819d78a3">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Inventory Prediction System</h3>
-                            <h4>Machine Learning Model using ARIMA</h4>
-                            <p class="lead">Engineered a prediction system using various time series forecasting models including ARIMA and SARIMA to predict inventory stock and sales. Preprocessed large datasets and conducted data analysis for optimal inventory levels.</p>
-                        </div>
-                    </div><a class="btn btn-dark btn-lg disabled d-flex justify-content-center align-items-center justify-content-xxl-center ms-0 ms-xl-0" role="button" style="border-radius: 15px;" href="https://github.com/saiherng/machine-learning" target="_blank"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                        </svg>&nbsp;Github</a>
-                </div>
-                <div class="col-auto d-flex flex-column justify-content-between align-items-xl-start align-items-xxl-start mx-0 px-3 px-xl-3">
-                    <div><img class="img-fluid rounded w-100 d-block fit-cover" style="height: 250px;" src="/assets/img/Free-Eccomerce-Illustrations-Vector-16.png?h=6564ba2e4414454186678022c386c1c4" width="456" height="200">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start d-xxl-flex justify-content-xxl-start">E-Commerce App</h3>
-                            <h4>Python, Flask, SQLite</h4>
-                            <p class="lead" style="/*font-size: 18px;*/">Built an e-commerce platform that helps vendors sell products online. Developed backend API using Flask framework and SQLite. Secured API routes using JSON Web Tokens. Implemented frontend using Bootstrap.</p>
-                        </div><a class="btn btn-info btn-lg ms-0 ms-xl-0" role="button" style="border-radius: 15px;" href="https://github.com/saiherng/ecommerce" target="_blank"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                            </svg>&nbsp;Github</a>
-                    </div>
-                </div>
-                <div class="col-auto offset-xxl-0 d-flex flex-column align-items-start mx-0 px-3 px-xl-3">
-                    <div style="overflow: visible;"><img class="img-fluid d-flex w-100 justify-content-start d-block fit-cover" style="height: 250px;" src="/assets/img/1_AwbXqUNmwtPi7afAqf150A.png?h=fea9d09f8afd44f7fda7b2b3ac993422">
-                        <div class="px-3 px-md-0 py-4">
-                            <h3 class="fw-semibold text-start">Compiler</h3>
-                            <h4>Python,&nbsp; TM Assembly Code</h4>
-                            <p class="lead">Built a compiler that translated FLAIRs programming language to machine code. Implemented parser, scanner and semantic analyzer to construct Abstract Syntax Tree as input for code generator.</p>
-                        </div>
-                    </div><a class="btn btn-info btn-lg ms-0 ms-xl-0" role="button" style="border-radius: 15px;" href="https://github.com/saiherng/FLAIR-Compilers"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                        </svg>&nbsp;Github</a>
-                </div>
-            </div>
-            <div class="py-3 my-lg-0 py-lg-0 py-xxl-5 arrow" style="text-align: center;"><a href="#experiences" data-bs-target="#client"><svg class="bi bi-arrow-down-square mt-xl-0 pt-xl-1 mb-xl-4 pb-xl-0" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" data-aos="fade" id="arrow-2" style="font-size: 40px;color: var(--bs-emphasis-color);">
-                        <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 2.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z"></path>
-                    </svg></a></div>
-        </div><!-- End: Projects Grid -->
-    </section><!-- End: #clients -->
-    <section class="position-relative pt-3 pt-sm-0 pt-md-0 mt-lg-0 pt-lg-5 pt-xl-5 pt-xxl-5 mb-0 mb-lg-0 pb-lg-0 mb-xl-0 pb-xl-0 py-0 py-xl-5" id="contact" style="background: #ededed;min-height: 400px;">
-        <div class="container position-relative py-md-4" style="background: #ededed;border-radius: 20px;">
-            <div class="row mt-0 pt-4 mb-3 mb-md-0" data-aos="fade-up" data-aos-duration="450">
-                <div class="col-md-8 col-xl-6 text-center mx-auto">
-                    <h1 class="display-3 fw-bold d-xl-flex justify-content-xl-center" style="text-align: center;">Contact Me</h1>
-                    <p class="lead fw-normal text-success w-lg-50" style="text-align: center;">Reach out to me&nbsp; for any questions.</p>
-                </div>
-            </div>
-            <div class="row d-flex justify-content-center pt-3">
-                <div class="col-md-6 col-lg-4 col-xl-5">
-                    <div class="d-flex h-100 flex-column justify-content-center align-items-start justify-content-xxl-center" data-aos="fade-right" data-aos-duration="450" data-aos-delay="100">
-                        <div class="d-flex align-items-center p-3">
-                            <div class="bs-icon-md bs-icon-rounded d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block bs-icon"><svg class="bi bi-envelope" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-emphasis-color);">
-                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"></path>
-                                </svg></div>
-                            <div class="px-2">
-                                <h6 class="fw-bold text-dark mb-0">Email</h6>
-                                <p class="lead fw-normal mb-0">saiherng14@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-center p-3">
-                            <div class="bs-icon-md bs-icon-rounded d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block bs-icon"><svg class="bi bi-linkedin" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-emphasis-color);">
-                                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
-                                </svg></div>
-                            <div class="px-2">
-                                <h6 class="fw-semibold mb-0">LinkedIn</h6>
-                                <p class="lead fw-normal mb-0">linkedin.com/in/saiherng14</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-center p-3">
-                            <div class="bs-icon-md bs-icon-rounded d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block bs-icon"><svg class="bi bi-github" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-emphasis-color);">
-                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
-                                </svg></div>
-                            <div class="px-2">
-                                <h6 class="fw-semibold mb-0">GitHub</h6>
-                                <p class="lead fw-normal mb-0">github.com/saiherng</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-center p-3">
-                            <div class="bs-icon-md bs-icon-rounded d-flex flex-shrink-0 justify-content-center align-items-center d-inline-block bs-icon"><svg class="bi bi-globe-americas" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" style="color: var(--bs-emphasis-color);">
-                                    <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M2.04 4.326c.325 1.329 2.532 2.54 3.717 3.19.48.263.793.434.743.484q-.121.12-.242.234c-.416.396-.787.749-.758 1.266.035.634.618.824 1.214 1.017.577.188 1.168.38 1.286.983.082.417-.075.988-.22 1.52-.215.782-.406 1.48.22 1.48 1.5-.5 3.798-3.186 4-5 .138-1.243-2-2-3.5-2.5-.478-.16-.755.081-.99.284-.172.15-.322.279-.51.216-.445-.148-2.5-2-1.5-2.5.78-.39.952-.171 1.227.182.078.099.163.208.273.318.609.304.662-.132.723-.633.039-.322.081-.671.277-.867.434-.434 1.265-.791 2.028-1.12.712-.306 1.365-.587 1.579-.88A7 7 0 1 1 2.04 4.327Z"></path>
-                                </svg></div>
-                            <div class="px-2">
-                                <h6 class="fw-semibold mb-0">Portfolio</h6>
-                                <p class="lead fw-normal mb-0">www.saiherng.tech</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-5 col-xl-4">
-                    <div>
-                        <form class="p-3 p-xl-4" data-aos="fade" data-aos-duration="450" data-aos-delay="150" data-bss-recipient="19bc99b860db9a822d70a49972594532"><!-- Start: Success Example -->
-                            <div class="mb-3"><input class="border rounded form-control form-control-lg" type="text" id="name-1" name="name" placeholder="Name" style="font-family: 'Source Sans Pro', sans-serif;" required="" autocomplete="off"></div><!-- End: Success Example --><!-- Start: Error Example -->
-                            <div class="mb-3"><input class="border rounded form-control form-control-lg" type="email" id="email-1" name="email" placeholder="Email" required="" inputmode="email" autocomplete="off"></div><!-- End: Error Example -->
-                            <div class="mb-3"><textarea class="border rounded form-control form-control-lg" id="message-1" name="message" rows="6" placeholder="Message" required="" autocomplete="off" spellcheck="true"></textarea></div>
-                            <div><button class="btn btn-success btn-lg w-100 d-block" type="submit" style="border-radius: 20px;">Send </button></div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section><!-- Start: Footer Dark -->
-    <footer class="text-center bg-dark mb-0 pb-4 pb-xxl-0">
-        <div class="container text-white py-5 py-lg-5">
-            <ul class="list-inline">
-                <li class="list-inline-item me-4"><a class="link-light" href="#experiences" style="text-decoration: none;">Experiences</a></li>
-                <li class="list-inline-item me-4"><a class="link-light" href="#projects" style="text-decoration: none;">Projects</a></li>
-                <li class="list-inline-item"><a class="link-light" href="#contact" style="text-decoration: none;">Contact</a></li>
-            </ul>
-            <p class="text-light mb-0">Copyright © 2025 Sai Herng&nbsp; |&nbsp; Portfolio&nbsp;</p>
-        </div><a href="#header" data-bs-target="#project"><svg class="bi bi-arrow-up-square mt-xl-0 pt-xl-1 mb-xl-4 pb-xl-0" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16" id="arrow-2" style="font-size: 40px;color: var(--bs-body-bg);">
-                <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 9.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z"></path>
-            </svg></a>
-    </footer><!-- End: Footer Dark -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="/assets/js/./embed/js/smart-forms.min.js?h=199a687806022ea2fed39c524f4e9468"></script>
-    <script src="/assets/js/bs-init.js?h=d0c6de1d0ecd5065d55e7b94664b5b10"></script>
+<style>
+.hero{position:relative;overflow:hidden;color:#15212e;background:linear-gradient(#8fc1ee,#c5dcef 48%,#fbdcc8 86%);min-height:clamp(620px,62vw,900px);display:flex;flex-direction:column}
+.hero>svg{position:absolute;bottom:0;left:-2%;width:104%;height:46%}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero [data-y]{will-change:transform}
+.sun{position:absolute;right:max(17vw,40px);top:11%;width:min(33vw,460px);aspect-ratio:1;border-radius:50%;background:#fff1dc}
+.me{position:absolute;right:-14px;bottom:0;width:min(58vw,860px)}
+.hero>svg.ridge{height:15%}
+nav{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:18px max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font:700 20px Archivo,sans-serif;font-stretch:115%}
+.say{position:relative;width:min(46%,600px);margin:clamp(24px,6vw,96px) 0 0 max(5vw,calc((100vw - 1240px)/2),16px)}
+.say h1{font-size:clamp(48px,7.6vw,116px);line-height:.92;font-weight:800;letter-spacing:-.035em}
+.say .role{font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.3;margin:22px 0 12px}
+.say div{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn.solid{background:#15212e;border-color:#15212e;color:#fff}.btn.solid:hover{background:#d6331d;border-color:#d6331d}
+.hero .btn:not(.solid):hover{background:#15212e;color:#fff;border-color:#15212e}
+@media(max-width:820px){.hero{min-height:0}.say{width:auto;margin:16px max(5vw,16px) 0}.me{position:relative;order:3;width:min(118%,680px);max-width:none;margin:36px -14px 0 auto;right:auto}.sun{top:auto;bottom:min(44vw,300px);right:min(34vw,240px);width:min(56vw,340px)}.hero>svg{height:min(62vw,380px)}.hero>svg.ridge{height:min(18vw,110px);z-index:1}}
+@media(max-width:480px){.sun{right:18vw}nav{gap:0 18px}nav a:first-child{width:100%}}
+</style>
+<header class="hero" id="top">
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="sun" data-y=".42" data-x="-6"></div>
+  <svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" data-y=".3" data-x="5"><path fill="#c3cde0" d="M0 150H90L112 120H265L290 165H400L425 135H610L640 180H760L785 110H960L990 150H1200V400H0Z"/></svg>
+  <svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" data-y=".2" data-x="10"><path fill="#a6b5d0" d="M0 235H60L85 205H210L232 250H350L372 215H520L548 268H720L745 225H900L930 260H1200V400H0Z"/></svg>
+  <svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true" data-y=".12" data-x="16"><path fill="#8396b8" d="M0 300C60 285 100 290 150 300L175 282H330L360 318C460 325 560 330 700 318L1200 330V400H0Z"/></svg>
+  <img class="me" data-y=".06" data-x="-12" src="img/sai.webp" width="1127" height="1016" alt="Sai Herng standing on a rocky canyon ledge in a black T-shirt and glasses">
+  <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#15212e" d="M0 22C90 10 170 30 250 26C330 22 400 6 480 14C560 24 620 52 720 70C860 92 1020 100 1200 108V121H0Z"/></svg>
+  <nav aria-label="Main"><a href="#top">Sai Herng</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+  <div class="say" data-y=".22" data-x="0">
+    <h1>Sai Herng</h1>
+    <p class="role">Software engineer with a QA background</p>
+    <p>I build full-stack web apps with React, Next.js and Django, and automate their testing with Playwright and Selenium. I learned QA in the games industry, testing everything from payments to player sign-in.</p>
+    <div><a class="btn solid" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+  </div>
+</header>
+
+<style>
+#work,#projects{position:relative;overflow:hidden}#work .in,#projects .in{position:relative}
+.glow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;color:rgb(143,193,238)}
+.duties h3{width:fit-content;background:linear-gradient(#3673ae,#3673ae) 0 88%/0 46% no-repeat;transition:background-size .35s ease-out}
+.duties li:hover h3{background-size:100% 46%}
+.work{background:var(--night);color:#eef3f8}
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,6vw,96px);margin-top:0}
+.job header p{color:#b9c7d6;margin-top:16px}.job header p b{color:#fff;font-weight:600}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:24px clamp(24px,4vw,56px)}
+.figs b{display:block;font:800 clamp(56px,8.5vw,124px)/.95 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.04em;color:var(--sky)}
+.figs p{margin-top:10px}
+.duties{grid-column:1/-1;list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px)}
+.duties li{border-top:1px solid #3a4b5d;padding-top:18px;color:#c4d0dc}
+.duties h3{font-size:20px;line-height:1.2;color:#fff;margin-bottom:8px;letter-spacing:-.01em}
+@media(max-width:820px){.job,.duties{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work"><canvas class="glow" aria-hidden="true"></canvas><div class="in job">
+  <header><h2>Software Test Engineer at SciPlay</h2><p><b>Cedar Falls, Iowa</b><br>February 2019 to August 2021<br>November 2025 to present</p></header>
+  <div class="figs">
+    <div><b>800+</b><p>bugs found and logged in Jira, many of them high or critical severity</p></div>
+    <div><b>75%</b><p>less manual test time after adding Playwright to automate regressions</p></div>
+  </div>
+  <ul class="duties">
+    <li><h3>Led test planning</h3>Ran QA across cross-functional teams, writing functional, regression, integration and performance test plans matched to project requirements.</li>
+    <li><h3>Tested whole systems</h3>Validated microservices end to end: game engine, payment gateways, messaging and notifications, analytics and user authentication.</li>
+    <li><h3>Automate end-to-end tests</h3>Design, develop, and maintain end-to-end automated test suites using Playwright to validate workflows and reduce manual regression testing.</li>
+  </ul>
+</div></section>
+
+<style>
+#projects .glow{color:light-dark(rgb(24,78,138),rgb(143,193,238))}
+.p h3,.row h3{width:fit-content;background:linear-gradient(var(--hi),var(--hi)) 0 88%/0 46% no-repeat;transition:background-size .35s ease-out;--hi:light-dark(#9ccbf5,#2f6aa6)}
+.p:hover h3,.p:focus-within h3,.row:hover h3,.row:focus-within h3{background-size:100% 46%}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(20px,2.4vw,32px);margin-top:clamp(32px,4vw,56px)}
+.p{grid-column:span 3;display:flex;flex-direction:column}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1254/784;background:#fff}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+.p:hover .shot img{transform:scale(1.03)}
+.p h3{font-size:clamp(21px,2vw,26px);margin:20px 0 8px}
+.p p{color:var(--soft)}
+.p .tech{color:var(--ink);font-weight:500;font-size:15px;margin-top:12px}
+.go{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:auto;padding-top:8px}
+.go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--coral)}
+.cover{border-radius:14px;aspect-ratio:1254/784;background:#ef452d;color:#15212e;padding:clamp(18px,2.6vw,36px);display:flex;flex-direction:column;justify-content:space-between;font:700 clamp(22px,3vw,40px)/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.02em}
+.cover span{display:flex;align-items:center;gap:.5em;border-top:2px solid #15212e;padding-top:.45em}
+.cover svg{width:.95em;height:.95em;margin-left:auto;flex:none}
+.more{margin-top:clamp(56px,7vw,96px);border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) 92px;gap:8px clamp(20px,4vw,56px);padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.row h3{font-size:22px;line-height:1.15}.row .tech{font-size:15px;font-weight:500;margin-top:8px}.row>p{color:var(--soft)}
+.row .go{margin:0;padding:0;justify-content:flex-end}.row .go a{min-height:28px}
+@media(max-width:640px){.p{grid-column:1/-1}.row{grid-template-columns:minmax(0,1fr)}.row .go{justify-content:flex-start}.row .go a{min-height:44px}}
+</style>
+<section class="band" id="projects"><canvas class="glow" aria-hidden="true"></canvas><div class="in">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="p"><div class="shot"><img src="img/cityschool.webp" alt="Home page of the CitySchool website with student photos in coloured shapes"></div>
+      <h3>CitySchool Education</h3><p>A responsive, content-managed school website with a blog and a career application page.</p><p class="tech">Django, Wagtail CMS, Bootstrap</p>
+      <div class="go"><a href="https://saiherng.pythonanywhere.com/">Visit the CitySchool site</a></div></article>
+    <article class="p"><div class="shot"><img src="img/gamebase.webp" alt="GameBase game directory with search, genre list and game cards"></div>
+      <h3>GameBase</h3><p>A game directory for any platform. Search by title, genre or platform, with data from the rawg.io API.</p><p class="tech">React, TypeScript, Vite, Chakra UI</p>
+      <div class="go"><a href="https://gamebase-sai-herng.vercel.app/">Open GameBase</a><a href="https://github.com/saiherng/gamebase">Code</a></div></article>
+    <article class="p"><div class="shot"><img src="img/tracker.webp" alt="Project Tracker dashboard with issue counts, a bar chart and a list of latest issues"></div>
+      <h3>Project Tracker</h3><p>A full-stack app for tracking project issues, with Google sign-in through OAuth and a Prisma data layer.</p><p class="tech">Next.js, React, Tailwind CSS, Radix UI, Prisma, Postgres</p>
+      <div class="go"><a href="https://project-tracker-sai-herng.vercel.app/">Open Project Tracker</a><a href="https://github.com/saiherng/project-tracker">Code</a></div></article>
+    <article class="p"><div class="cover" aria-hidden="true">
+        <span>End-to-end<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M3 13l6 6L21 5"/></svg></span>
+        <span>Security<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M3 13l6 6L21 5"/></svg></span>
+        <span>Load<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M3 13l6 6L21 5"/></svg></span></div>
+      <h3>Selenium Test Framework</h3><p>An automated framework that runs functional and non-functional suites, covering end-to-end, security and performance load tests.</p><p class="tech">Python, PyTest, Selenium</p>
+      <div class="go"><a href="https://github.com/saiherng/apollo-test">Code for the test framework</a></div></article>
+    <article class="p"><div class="shot"><img src="img/receivables.webp" alt="Sign-in screen of the receivables app"></div>
+      <h3>Lu Cosmetics receivables</h3><p>Tracks invoices and payment collection for a finance team. It cut manual reconciliation time by 45% and made cash flow easier to see.</p><p class="tech">Next.js, React, Tailwind CSS, PostgreSQL on Supabase</p>
+      <div class="go"><a href="https://receivables-app.vercel.app/">Open the receivables app</a></div></article>
+    <article class="p"><div class="shot"><img src="img/dental.webp" alt="Home page of the ShweDenti dental website"></div>
+      <h3>ShweDenti dental website</h3><p>A responsive site for a dental company, with an order form for custom dental supplies and an online store built on the Reflow API.</p><p class="tech">Django, Wagtail CMS, Bootstrap</p>
+      <div class="go"><a href="https://myanmar-dental.com">Visit myanmar-dental.com</a></div></article>
+  </div>
+  <div class="more">
+    <article class="row"><div><h3>FLAIR compiler</h3><p class="tech">Python, TM assembly</p></div><p>Translates the FLAIR language to machine code. The scanner, parser and semantic analyzer build an abstract syntax tree that feeds the code generator.</p><div class="go"><a href="https://github.com/saiherng/FLAIR-Compilers" aria-label="Code for the FLAIR compiler">Code</a></div></article>
+    <article class="row"><div><h3>Inventory prediction</h3><p class="tech">Python, ARIMA, SARIMA</p></div><p>Forecasts stock and sales with time series models, using large preprocessed datasets to find the best inventory levels.</p><div class="go"><a href="https://github.com/saiherng/machine-learning" aria-label="Code for inventory prediction">Code</a></div></article>
+    <article class="row"><div><h3>E-commerce app</h3><p class="tech">Python, Flask, SQLite, Bootstrap</p></div><p>Helps vendors sell products online, with a Flask backend whose API routes are secured by JSON Web Tokens.</p><div class="go"><a href="https://github.com/saiherng/ecommerce" aria-label="Code for the e-commerce app">Code</a></div></article>
+    <article class="row"><div><h3>Medical referral system</h3><p class="tech">PHP, MySQL, Bootstrap</p></div><p>Lets doctors and healthcare providers schedule meetings and exchange referrals, with hashed passwords and user sessions.</p><div class="go"><a href="https://github.com/saiherng/medicalreferral" aria-label="Code for the medical referral system">Code</a></div></article>
+  </div>
+</div></section>
+
+<style>
+.tools{background:#fbdcc8;color:#15212e}
+.tools dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(20px,3vw,48px);margin:clamp(28px,4vw,48px) 0 0}
+.tools dt{font-weight:600;padding-bottom:12px;border-bottom:2px solid #15212e;margin-bottom:12px}
+.tools dd{margin:0;font:600 clamp(18px,1.7vw,22px)/1.5 Archivo,sans-serif}
+@media(max-width:900px){.tools dl{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band tools" id="tools"><div class="in">
+  <h2>Tools I work with</h2>
+  <dl>
+    <div><dt>Testing</dt><dd>Selenium</dd><dd>PyTest</dd><dd>Postman</dd><dd>Charles Proxy</dd><dd>Jira</dd></div>
+    <div><dt>Frontend</dt><dd>React</dd><dd>Next.js</dd><dd>TypeScript</dd><dd>Tailwind CSS</dd><dd>Bootstrap</dd></div>
+    <div><dt>Backend</dt><dd>Python</dd><dd>Django</dd><dd>Flask</dd><dd>Prisma</dd><dd>PHP</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL</dd><dd>Supabase</dd><dd>MySQL</dd><dd>SQLite</dd><dd>ARIMA models</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.end{position:relative;overflow:hidden;background:linear-gradient(#15212e,#26415f);color:#fff;padding-bottom:clamp(150px,20vw,260px)}
+.end>svg{position:absolute;inset:auto 0 0;width:100%;height:clamp(110px,15vw,200px)}
+.end canvas{position:absolute;inset:0;width:100%;height:100%}.end .in{position:relative}
+.end p{color:#c4d3e2;margin-top:16px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:clamp(28px,4vw,48px) 0 28px}
+.mail a{font:700 clamp(23px,4.6vw,56px)/1.1 Archivo,sans-serif;letter-spacing:-.02em;text-decoration-thickness:2px}
+.mail .btn{min-width:132px;justify-content:center}.mail .btn:hover{background:#fff;color:#15212e}
+.soc{display:flex;flex-wrap:wrap;gap:4px 32px}.soc a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.end small{position:absolute;z-index:1;left:0;right:0;bottom:18px;padding:0 max(5vw,16px);font-size:14px;color:#c4d3e2}
+</style>
+<footer class="band end" id="contact"><canvas id="rain2" aria-hidden="true"></canvas><div class="in">
+  <h2>Get in touch</h2>
+  <p>Send me a note about a role, a project or any question.</p>
+  <div class="mail"><a href="mailto:saiherng14@gmail.com" id="em">saiherng14@gmail.com</a><button class="btn" id="copy" type="button" aria-live="polite">Copy email</button></div>
+  <div class="soc"><a href="https://www.linkedin.com/in/saiherng14">linkedin.com/in/saiherng14</a><a href="https://github.com/saiherng">github.com/saiherng</a></div>
+</div>
+<svg viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#34557a" d="M0 60H100L125 30H290L318 78H430L455 48H640L670 90H790L815 20H980L1010 62H1200V201H0Z"/><path fill="#223a55" d="M0 110H70L95 84H240L265 122H420L445 96H600L630 136H800L825 100H1000L1028 128H1200V201H0Z"/><path fill="#101a25" d="M0 150C200 130 380 160 600 156S1000 140 1200 152V201H0Z"/></svg>
+<small>© 2026 Sai Herng</small></footer>
+
+<script>
+{ // Matrix rain behind the header and footer. Settings for each are at the end of this block.
+  const CELL=22,FPS=14,glyphs='01アイウエカキクケサシスセタチツナニネハヒフホマミムモヤラリル{}<>=/;+*';
+  const still=matchMedia('(prefers-reduced-motion:reduce)');
+  const pick=()=>glyphs[Math.random()*glyphs.length|0];
+  const rain=(id_,trail,strength)=>{
+  const cv=document.getElementById(id_),c=cv.getContext('2d');
+  let w=0,h=0,rows=0,cols=[],seen=true,last=0,id=0;
+  const drop=start=>({y:start?Math.random()*rows*1.4:-Math.random()*rows*.5,v:.25+Math.random()*.45,n:7+Math.random()*12|0,g:Array.from({length:rows},pick)});
+  const paint=()=>{
+    c.clearRect(0,0,w,h);
+    cols.forEach((d,i)=>{
+      const head=Math.floor(d.y);
+      for(let k=0;k<d.n;k++){
+        const row=head-k; if(row<0||row>=rows)continue;
+        const a=(1-k/d.n)*Math.max(0,1-row/rows*1.25); if(a<=0)continue;
+        c.fillStyle=k?`rgba(${trail},${a*strength})`:`rgba(255,255,255,${Math.min(1,a*strength*2.6)})`;
+        c.fillText(d.g[row],i*CELL+CELL/2,row*CELL+CELL/2);
+      }
+    });
+  };
+  const step=()=>cols.forEach((d,i)=>{d.y+=d.v;if(Math.random()<.2)d.g[Math.random()*rows|0]=pick();if(d.y-d.n>rows)cols[i]=drop()});
+  const loop=t=>{id=0;if(!seen||document.hidden||still.matches)return;if(t-last>1000/FPS){last=t;step();paint()}id=requestAnimationFrame(loop)};
+  const run=()=>{if(!id)id=requestAnimationFrame(loop)};
+  const size=()=>{
+    const nw=cv.clientWidth,nh=cv.clientHeight; if(!nw||(nw===w&&nh===h))return;
+    w=nw;h=nh;const q=Math.min(devicePixelRatio||1,1.5);cv.width=w*q;cv.height=h*q;c.scale(q,q);
+    c.font='500 16px ui-monospace,Menlo,Consolas,monospace';c.textAlign='center';c.textBaseline='middle';
+    rows=Math.ceil(h/CELL);cols=Array.from({length:Math.ceil(w/CELL)},()=>drop(true));paint();run();
+  };
+  const sizeWatch=new ResizeObserver(size),viewWatch=new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()});
+  sizeWatch.observe(cv);viewWatch.observe(cv);
+  document.addEventListener('visibilitychange',run);still.addEventListener('change',run);
+  };
+  // canvas id, trail colour, strength (higher is bolder)
+  rain('rain','24,78,138',.34);
+  rain('rain2','143,193,238',.24);
+}
+{ // Experience and Projects: matrix characters light up around the mouse, drip downward and fade
+  const STRENGTH=.25,REACH=150,CELL=22,glyphs='01アイウエカキクケサシスセタチツナニネハヒフホマミムモヤラリル{}<>=/;+*';
+  const still=matchMedia('(prefers-reduced-motion:reduce)');
+  const pick=()=>glyphs[Math.random()*glyphs.length|0];
+  const glow=sec=>{
+  const cv=sec.querySelector('.glow'),c=cv.getContext('2d'),lit=new Map();
+  let w=0,h=0,at=null,last=0,id=0;
+  const size=()=>{
+    const nw=sec.clientWidth,nh=sec.clientHeight; if(nw===w&&nh===h)return;
+    w=nw;h=nh;const q=w*h>5e6?1:Math.min(devicePixelRatio||1,1.5);cv.width=w*q;cv.height=h*q;c.scale(q,q);lit.clear();
+    c.font='500 16px ui-monospace,Menlo,Consolas,monospace';c.textAlign='center';c.textBaseline='middle';
+  };
+  const heat=(x,y,v)=>{const k=x+','+y,o=lit.get(k);if(o)o.v=Math.max(o.v,v);else lit.set(k,{x,y,v,g:pick()})};
+  const tick=()=>{
+    if(at){
+      const b=sec.getBoundingClientRect(),px=at.x-b.left,py=at.y-b.top,n=Math.ceil(REACH/CELL),cx=px/CELL|0,cy=py/CELL|0;
+      for(let x=cx-n;x<=cx+n;x++)for(let y=cy-n;y<=cy+n;y++){
+        const v=1-Math.hypot(x*CELL+CELL/2-px,y*CELL+CELL/2-py)/REACH;
+        if(v>0&&Math.random()<.35)heat(x,y,v*(.55+Math.random()*.45));
+      }
+    }
+    for(const o of [...lit.values()])if(o.v>.3&&Math.random()<.06)heat(o.x,o.y+1,o.v*.95);
+    c.clearRect(0,0,w,h);c.fillStyle=getComputedStyle(cv).color;
+    for(const [k,o] of lit){
+      o.v*=.9; if(o.v<.04){lit.delete(k);continue}
+      if(Math.random()<.08)o.g=pick();
+      c.globalAlpha=o.v*STRENGTH;c.fillText(o.g,o.x*CELL+CELL/2,o.y*CELL+CELL/2);
+    }
+    c.globalAlpha=1;
+  };
+  const loop=t=>{id=0;if(t-last>40){last=t;tick()}if(at||lit.size)id=requestAnimationFrame(loop)};
+  sec.addEventListener('pointermove',e=>{
+    if(e.pointerType!=='mouse'||still.matches)return;
+    size();at={x:e.clientX,y:e.clientY};if(!id)id=requestAnimationFrame(loop);
+  });
+  sec.addEventListener('pointerleave',()=>{at=null});
+  };
+  ['work','projects'].forEach(k=>glow(document.getElementById(k)));
+}
+{ // Header parallax: data-y = share of the scroll a layer lags by, data-x = pixels it shifts with the mouse
+  const hero=document.getElementById('top'),layers=[...hero.querySelectorAll('[data-y]')].map(e=>({e,y:+e.dataset.y,x:+e.dataset.x,text:e.classList.contains('say')}));
+  const still=matchMedia('(prefers-reduced-motion:reduce)'),stacked=matchMedia('(max-width:820px)');
+  let aim=0,mx=0,on=0;
+  const draw=()=>{
+    on=0;
+    if(still.matches){layers.forEach(l=>l.e.style.transform='');return}
+    const top=Math.max(0,Math.min(scrollY,hero.offsetHeight));
+    mx+=(aim-mx)*.08; if(Math.abs(aim-mx)<.002)mx=aim;
+    for(const l of layers)l.e.style.transform=`translate3d(${(l.x*mx).toFixed(2)}px,${(l.text&&stacked.matches?0:l.y*top).toFixed(2)}px,0)`;
+    if(mx!==aim)ask();
+  };
+  const ask=()=>{on||=requestAnimationFrame(draw)};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);still.addEventListener('change',ask);
+  hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){aim=e.clientX/innerWidth*2-1;ask()}});
+  hero.addEventListener('pointerleave',()=>{aim=0;ask()});
+  ask();
+}
+{
+  const b=document.getElementById('copy');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('saiherng14@gmail.com');b.textContent='Copied'}
+    catch{const r=document.createRange();r.selectNodeContents(document.getElementById('em'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+    setTimeout(()=>b.textContent='Copy email',2000);
+  });
+}
+</script>
 </body>
-
 </html>
