@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sai Herng portfolio</title>
-<meta name="claude:search" content="Personal portfolio website for a software and QA engineer, told as one scroll. A portrait stands on a canyon ledge while the sun and a giant name set behind it, 800 characters light up for logged bugs, full-screen project panels stack over each other, and a moon rises over the contact details. Matrix characters react to the cursor.">
+<meta name="claude:search" content="Personal portfolio website for a software and QA engineer, told as one scroll. A portrait stands on a canyon ledge while the sun and a giant name set behind it, 900 characters light up for logged bugs, full-screen project panels stack over each other, and a moon rises over the contact details. Matrix characters react to the cursor.">
 <meta name="description" content="Sai Herng is a software engineer and QA engineer who builds web applications and automated tests.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -39,19 +39,23 @@ img{display:block;max-width:100%;height:auto}
 .me{right:-14px;bottom:0;width:auto;height:min(73svh,54vw);max-width:none;transform-origin:62% 100%}
 .ridge{left:0;right:0;top:100%;height:130vh;margin-top:-13vh;background:linear-gradient(transparent 13vh,var(--night) calc(13vh - 1px))}
 .ridge svg{display:block;width:100%;height:13vh}
-.intro{left:max(5vw,16px);bottom:17svh;width:min(38vw,500px)}
-.intro b{display:block;font-size:clamp(20px,2vw,28px);line-height:1.2;margin-bottom:10px;font-weight:600}
+.intro{left:max(5vw,16px);bottom:17svh;width:min(42vw,580px);font-size:clamp(18px,1.45vw,21px);line-height:1.5}
+@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.intro{font-family:Geist,"Instrument Sans",system-ui,sans-serif;letter-spacing:-.012em}
+.intro b{display:block;font-size:clamp(23px,2.7vw,39px);line-height:1.08;margin-bottom:14px;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
 .stage nav{top:0;left:0;right:0;display:flex;gap:0 clamp(16px,3vw,40px);padding:12px max(5vw,16px)}
 .stage nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
 .stage nav a:last-child{margin-left:auto}.stage nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .stage [data-m],.ridge,.intro{will-change:transform}
 @media(max-aspect-ratio:1/1){
   .stage h1{text-align:left;left:max(4vw,14px);top:66px;white-space:normal;font-size:min(25.5vw,19svh)}
-  .intro{top:calc(66px + min(25.5vw,19svh)*1.72 + 14px);bottom:auto;width:min(86vw,460px)}
-  .intro p{font-size:16px;line-height:1.45}
+  .intro{top:calc(66px + min(25.5vw,19svh)*1.72 + 14px);bottom:auto;width:min(90vw,560px)}
+  .intro p{font-size:clamp(17px,2.6vw,20px);line-height:1.42}
   .me{height:min(37svh,88vw)}.sun{top:auto;bottom:15svh;right:14vw;width:32svh}.mesa{height:26%}
   .ridge{margin-top:-7vh}.ridge svg{height:7vh}.ridge{background:linear-gradient(transparent 7vh,var(--night) calc(7vh - 1px))}
 }
+@media(max-width:480px){.me{height:34svh}}
+@media(max-width:480px) and (max-height:740px){.me{height:27svh}.intro b{font-size:20px;margin-bottom:6px}.intro p{font-size:16px;line-height:1.4}}
 @media(prefers-reduced-motion:reduce){.hero{height:100vh;height:100svh;min-height:600px}}
 </style>
 <header class="hero" id="top"><div class="stage">
@@ -63,7 +67,7 @@ img{display:block;max-width:100%;height:auto}
   <svg class="mesa" data-m="11" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#a6b5d0" d="M0 238L58 233L70 212L86 203L208 207L219 230L232 252L348 249L371 213L450 219L519 212L531 243L549 270L718 266L744 226L898 222L914 243L930 262L1200 256V400H0Z"/></svg>
   <svg class="mesa" data-m="18" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#8396b8" d="M0 300C60 285 100 290 150 300L172 283L332 279L360 318C460 325 560 330 700 318L1200 330V400H0Z"/></svg>
   <img class="me" data-m="-12" src="img/sai.webp" width="1127" height="1016" alt="Sai Herng standing on a rocky canyon ledge in a black T-shirt and glasses">
-  <div class="intro"><b>Software engineer with a QA background</b><p>I build full-stack web apps with React, Next.js and Django, and automate their testing with Playwright and Selenium. I learned QA in the games industry, testing everything from payments to player sign-in.</p></div>
+  <div class="intro"><b>Software Engineer with a QA background</b><p>I build full-stack web applications with React, Next.js, Python and Django, and automate their testing with Playwright and Selenium. My QA experience comes from the games industry, where I test end to end, from in-game features to the backend services that support them.</p></div>
   <div class="ridge" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#15212e" d="M0 22C90 10 170 30 250 26C330 22 400 6 480 14C560 24 620 52 720 70C860 92 1020 100 1200 108V121H0Z"/></svg></div>
   <nav aria-label="Main"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
 </div></header>
@@ -87,26 +91,32 @@ img{display:block;max-width:100%;height:auto}
 .bar{position:relative;height:clamp(52px,6vw,84px);background:#26374a;margin-top:10px}
 .bar i{display:block;width:25%;height:100%;background:var(--sky)}
 .key{margin-top:10px;color:#c4d0dc}
-.duties{list-style:none;margin:clamp(80px,11vw,160px) 0 0;padding:0}
-.duties li{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:10px clamp(24px,5vw,80px);align-items:center;padding:clamp(24px,3vw,40px) 0;border-top:1px solid #3a4b5d;color:#c4d0dc}
+.tasks{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);margin-top:clamp(80px,11vw,160px)}
+.duties{list-style:none;margin:0;padding:0}
+.duties li{padding:clamp(24px,3vw,40px) 0;border-top:1px solid #3a4b5d;color:#c4d0dc}
+.duties li:first-child{border:0;padding-top:0}.duties li:last-child{padding-bottom:0}
+.duties span{display:block;max-width:56ch;margin-top:14px;font-size:clamp(17px,1.35vw,19px)}
+.side .suite{position:sticky;top:18vh;padding:0}.side .suite div{background:#26374a;font-size:clamp(26px,3.4vw,54px)}
 .duties h3,.row h3,.panel h3{background:linear-gradient(var(--hi),var(--hi)) 0 88%/0 46% no-repeat;transition:background-size .45s cubic-bezier(.2,.8,.2,1);width:fit-content}
 .duties h3{--hi:#3673ae;font-size:clamp(26px,4vw,56px);color:#fff}
 .duties li:hover h3,.row:hover h3,.row:focus-within h3,.panel:hover h3{background-size:100% 46%}
+@media(max-width:700px),(max-aspect-ratio:1/1){.tasks{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.work{margin-top:0}}
-@media(max-width:700px){.say,.duties li{grid-template-columns:minmax(0,1fr)}.say{gap:18px}}
+@media(max-width:700px){.say{grid-template-columns:minmax(0,1fr)}.say{gap:18px}}
 </style>
 <section class="band work" id="work"><canvas class="glow" aria-hidden="true"></canvas><div class="in">
   <h2>Software Test Engineer at SciPlay</h2>
   <div class="years"><div class="track" aria-hidden="true"><i style="left:1%;width:32%"></i><i style="left:85.4%;width:14.6%"></i></div>
     <div><span>February 2019 to August 2021</span><span>November 2025 to present</span></div><p>Cedar Falls, Iowa</p></div>
-  <div class="bugs"><div class="say"><b id="n">800+</b><p>bugs found and logged in Jira, many of them high or critical severity</p></div><canvas id="bugs" role="img" aria-label="A field of 800 characters, one for each bug"></canvas></div>
+  <div class="bugs"><div class="say"><b id="n">900+</b><p>bugs found and logged in Jira, many of them high or critical severity</p></div><canvas id="bugs" role="img" aria-label="A field of 900 characters, one for each bug"></canvas></div>
   <div class="cut"><div class="say"><b>75%</b><p>less manual test time after adding Playwright to automate regressions</p></div>
     <div class="bar" aria-hidden="true"><i id="cut"></i></div><p class="key">Manual test time, before and after</p></div>
-  <ul class="duties">
+  <div class="tasks"><ul class="duties">
     <li><h3>Led test planning</h3><span>Ran QA across cross-functional teams, writing functional, regression, integration and performance test plans matched to project requirements.</span></li>
-    <li><h3>Tested whole systems</h3><span>Validated microservices end to end: game engine, payment gateways, messaging and notifications, analytics and user authentication.</span></li>
-    <li><h3>Automate end-to-end tests</h3><span>Design, develop, and maintain end-to-end automated test suites using Playwright to validate workflows and reduce manual regression testing.</span></li>
+    <li><h3>Tested end-to-end</h3><span>Tested game features and validated the microservices behind them: game engine, payment gateways, messaging and notifications, analytics and user authentication.</span></li>
+    <li><h3>Automated workflows and regressions</h3><span>Design, develop, and maintain automated end-to-end, security and load test suites using Playwright to validate workflows and reduce manual regression testing.</span></li>
   </ul>
+  <div class="side"><div class="suite" aria-hidden="true"><div><i></i><span>End-to-end</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div><div><i></i><span>Security</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div><div><i></i><span>Load</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div></div></div></div>
 </div></section>
 
 <style>
@@ -146,9 +156,6 @@ img{display:block;max-width:100%;height:auto}
     <article class="panel" style="--c:#bfe3ea;--t:#15212e;--hi:#7cc3d1"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Project Tracker</h3><p>A full-stack app for tracking project issues, with Google sign-in through OAuth and a Prisma data layer.</p><p class="tech">Next.js, React, Tailwind CSS, Radix UI, Prisma, Postgres</p>
       <div class="go"><a href="https://project-tracker-sai-herng.vercel.app/">Open Project Tracker</a><a href="https://github.com/saiherng/project-tracker">Code</a></div></div>
       <div class="shot"><img src="img/tracker.webp" width="1254" height="784" alt="Project Tracker dashboard with issue counts, a bar chart and a list of latest issues"></div></div></article>
-    <article class="panel" style="--c:#0e1720;--t:#eef3f8;--hi:#2c7d3a"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Selenium Test Framework</h3><p>An automated framework that runs functional and non-functional suites, covering end-to-end, security and performance load tests.</p><p class="tech">Python, PyTest, Selenium</p>
-      <div class="go"><a href="https://github.com/saiherng/apollo-test">Code for the test framework</a></div></div>
-      <div class="suite" aria-hidden="true"><div><i></i><span>End-to-end</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div><div><i></i><span>Security</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div><div><i></i><span>Load</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path pathLength="1" stroke-dasharray="1" d="M3 13l6 6L21 5"/></svg></div></div></div></article>
     <article class="panel" style="--c:#4a4036;--t:#fff;--hi:#8d7459"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Lu Cosmetics receivables</h3><p>Tracks invoices and payment collection for a finance team. It cut manual reconciliation time by 45% and made cash flow easier to see.</p><p class="tech">Next.js, React, Tailwind CSS, PostgreSQL on Supabase</p>
       <div class="go"><a href="https://receivables-app.vercel.app/">Open the receivables app</a></div></div>
       <div class="shot"><img src="img/receivables.webp" width="1254" height="784" alt="Sign-in screen of the receivables app"></div></div></article>
@@ -171,7 +178,7 @@ img{display:block;max-width:100%;height:auto}
 </style>
 <section class="band tools" id="tools"><div class="in">
   <h2>Tools I work with</h2>
-  <p id="words">I test with Playwright, Selenium, PyTest, Postman, Charles Proxy and Jira. I build interfaces in React, Next.js, TypeScript, Tailwind CSS and Bootstrap. Behind them I use Python, Django, Flask, Prisma and PHP. The data sits in PostgreSQL, Supabase, MySQL or SQLite, and I forecast it with ARIMA.</p>
+  <p id="words">I test with Playwright, Selenium, PyTest, Postman, Charles Proxy and Jira. I build interfaces in React, Next.js, TypeScript, Tailwind CSS and Bootstrap. Behind them I use Python, Django, Flask, Prisma and PHP. The data sits in PostgreSQL, Supabase, MySQL or SQLite.</p>
 </div></section>
 
 <style>
@@ -279,23 +286,23 @@ img{display:block;max-width:100%;height:auto}
   const cl=v=>Math.max(0,Math.min(1,v)),out=v=>1-(1-v)**3;
   const hero=$('.hero'),stage=$('.stage'),mesas=$$('.mesa'),me=$('.me'),sun=$('.sun'),name=$('.stage h1'),dusk=$('.dusk'),ridge=$('.ridge'),intro=$('.intro'),nav=$('.stage nav');
   const panels=$$('.panel').map(e=>({e,box:e.querySelector('.in2'),h3:e.querySelector('h3'),img:e.querySelector('.shot img'),bars:[...e.querySelectorAll('.suite i')],ticks:[...e.querySelectorAll('.suite path')]}));
-  const spans=$$('.track i'),cut=$('#cut'),num=$('#n'),stretch=$$('[data-stretch]'),slide=$$('.duties h3,.row h3'),moon=$('.moon'),far=$$('[data-f]');
+  const spans=$$('.track i'),cut=$('#cut'),num=$('#n'),stretch=$$('[data-stretch]'),slide=$$('.duties h3,.row h3'),moon=$('.moon'),side=$('.side'),far=$$('[data-f]');
   // Words of the tools sentence light up one by one
   const para=$('#words'),words=para.textContent.split(' ').map(t=>{const s=document.createElement('span');s.textContent=t;return s});
   para.replaceChildren(...words.flatMap((s,i)=>i?[' ',s]:[s]));
-  // 800 characters, one per bug
-  const cv=$('#bugs'),g=cv.getContext('2d'),chars='01アイウエカキクケサシスセタチツナニネハヒフホマミムモ{}<>=/;+*',field=Array.from({length:800},()=>chars[Math.random()*chars.length|0]);
+  // 900 characters, one per bug
+  const cv=$('#bugs'),g=cv.getContext('2d'),chars='01アイウエカキクケサシスセタチツナニネハヒフホマミムモ{}<>=/;+*',field=Array.from({length:900},()=>chars[Math.random()*chars.length|0]);
   let shown=-1,cw=0,n=0,cell=0;
   const sizeBugs=()=>{
     const w=cv.clientWidth;if(!w||w===cw)return;cw=w;n=w>640?50:25;cell=w/n;
-    const h=cell*800/n,q=Math.min(devicePixelRatio||1,2);cv.width=w*q;cv.height=h*q;cv.style.height=h+'px';g.scale(q,q);
+    const h=cell*900/n,q=Math.min(devicePixelRatio||1,2);cv.width=w*q;cv.height=h*q;cv.style.height=h+'px';g.scale(q,q);
     g.font=`600 ${cell*.74}px ui-monospace,Menlo,Consolas,monospace`;g.textAlign='center';g.textBaseline='middle';shown=-1;
   };
   const bugs=k=>{
     if(k===shown)return;
-    let a=shown<0?0:Math.min(k,shown),b=shown<0?800:Math.max(k,shown);shown=k;
+    let a=shown<0?0:Math.min(k,shown),b=shown<0?900:Math.max(k,shown);shown=k;
     for(let i=a;i<b;i++){const x=i%n*cell,y=(i/n|0)*cell;g.clearRect(x,y,cell,cell);g.fillStyle=i<k?'#ff7a62':'#31465c';g.fillText(field[i],x+cell/2,y+cell/2)}
-    num.textContent=k>=800?'800+':k;
+    num.textContent=k>=900?'900+':k;
   };
   // Positions are measured with sticky panels taken as if they were not stuck
   let H=0,at=new Map(),heroLen=1,tops=[];
@@ -303,14 +310,14 @@ img{display:block;max-width:100%;height:auto}
   const measure=()=>{
     sizeBugs();H=innerHeight;heroLen=Math.max(1,hero.offsetHeight-stage.offsetHeight);
     panels.forEach(p=>{p.e.style.position='';if(p.e.offsetHeight>H+2)p.e.style.position='relative'}); // too tall to pin
-    for(const e of [...spans,cut,cv,para,...stretch,...slide])at.set(e,[abs(e),e.offsetHeight]);
+    for(const e of [...spans,side,cut,cv,para,...stretch,...slide])at.set(e,[abs(e),e.offsetHeight]);
     let y=abs($('#panels'));tops=panels.map(p=>{const t=y;y+=p.e.offsetHeight;return t});
     at.set(moon,[abs($('#contact')),$('#contact').offsetHeight]);ask();
   };
   let y=scrollY,aim=0,mx=0,on=0;
   // 0 when the element's top is at `from` of the screen height, 1 when it reaches `to`
   const go=(e,from,to)=>{const[t]=at.get(e);return cl((y+H*from-t)/(H*(from-to)))};
-  const rest=()=>{bugs(800);$$('[data-m],.ridge,.intro,.in2,.panel h3,.shot img,.suite i,.track i,#cut,.duties h3,.row h3,.moon,[data-f]').forEach(e=>e.style.transform='');words.forEach(s=>s.style.opacity='');stretch.forEach(e=>e.style.fontStretch='');$$('.suite path').forEach(e=>e.style.strokeDashoffset='');dusk.style.opacity='';cut.style.width='';intro.style.opacity='';nav.style.color=''};
+  const rest=()=>{bugs(900);$$('[data-m],.ridge,.intro,.in2,.panel h3,.shot img,.suite i,.track i,#cut,.duties h3,.row h3,.moon,[data-f]').forEach(e=>e.style.transform='');words.forEach(s=>s.style.opacity='');stretch.forEach(e=>e.style.fontStretch='');$$('.suite path').forEach(e=>e.style.strokeDashoffset='');dusk.style.opacity='';cut.style.width='';intro.style.opacity='';nav.style.color=''};
   const draw=()=>{
     on=0;if(still.matches){rest();return}
     y+=(scrollY-y)*.16;if(Math.abs(scrollY-y)<.3)y=scrollY;
@@ -327,8 +334,9 @@ img{display:block;max-width:100%;height:auto}
       ridge.style.transform=`translate3d(0,${-r*102}vh,0)`;
     }
     spans.forEach((e,i)=>e.style.transform=`scaleX(${out(cl(go(e,.95,.45)*2-i*.8))})`);
-    bugs(Math.round(go(cv,.85,.12)*800));
+    bugs(Math.round(go(cv,1,.5)*900));
     cut.style.width=100-75*out(go(cut,.85,.35))+'%';
+    const k0=go(side,.95,.4);side.querySelectorAll('i').forEach((b,j)=>{const q=cl((k0-j*.27)/.44);b.style.transform=`scaleX(${q})`;side.querySelectorAll('path')[j].style.strokeDashoffset=1-cl((q-.8)/.2)});
     stretch.forEach(e=>e.style.fontStretch=62+63*out(go(e,1,.35))+'%');
     slide.forEach(e=>e.style.transform=`translate3d(${((1-out(go(e,1,.6)))*9).toFixed(2)}vw,0,0)`);
     panels.forEach((p,i)=>{
@@ -339,7 +347,7 @@ img{display:block;max-width:100%;height:auto}
       if(p.img)p.img.style.transform=`perspective(1400px) translate3d(${((1-k)*16).toFixed(2)}%,${((1-k)*18).toFixed(2)}%,0) rotateY(${(-(1-k)*38).toFixed(2)}deg) rotateZ(${((1-k)*7).toFixed(2)}deg)`;
       p.bars.forEach((b,j)=>{const q=cl((e-.35-j*.14)/.32);b.style.transform=`scaleX(${q})`;p.ticks[j].style.strokeDashoffset=1-cl((q-.8)/.2)});
     });
-    const w=go(para,.85,.15)*1.05*words.length;words.forEach((s,i)=>s.style.opacity=(.2+.8*cl(w-i)).toFixed(2));
+    const w=go(para,.9,.3)*1.05*words.length;words.forEach((s,i)=>s.style.opacity=(.2+.8*cl(w-i)).toFixed(2));
     const[ft,fh]=at.get(moon),f=cl((y+H-ft)/fh);
     moon.style.transform=`translate3d(0,${((1-out(f))*70).toFixed(1)}vh,0)`;
     far.forEach(e=>e.style.transform=`translate3d(0,${((1-f)*e.dataset.f).toFixed(1)}px,0)`);
