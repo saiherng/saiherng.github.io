@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sai Herng portfolio</title>
-<meta name="claude:search" content="Personal portfolio website for a software and QA engineer, told as one scroll. A portrait stands on a canyon ledge while the sun and a giant name set behind it, 900 characters light up for logged bugs, full-screen project panels stack over each other, and a moon rises over the contact details. Matrix characters react to the cursor.">
+<title>Sai Herng Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for a software and QA engineer, told as one scroll. A portrait stands on a canyon ledge while the sun and a giant name set behind it, a beetle made of 900 characters lights up for logged bugs, full-screen project panels stack over each other, and a moon rises over the contact details. Matrix characters react to the cursor.">
 <meta name="description" content="Sai Herng is a software engineer and QA engineer who builds web applications and automated tests.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -54,8 +54,8 @@ img{display:block;max-width:100%;height:auto}
   .me{height:min(37svh,88vw)}.sun{top:auto;bottom:15svh;right:14vw;width:32svh}.mesa{height:26%}
   .ridge{margin-top:-7vh}.ridge svg{height:7vh}.ridge{background:linear-gradient(transparent 7vh,var(--night) calc(7vh - 1px))}
 }
-@media(max-width:600px){.me{height:57svh;bottom:-22svh;right:-80px}.sun{bottom:9svh;right:12vw;width:36svh}}
-@media(max-width:480px) and (max-height:740px){.me{height:52svh;bottom:-24.5svh;right:-40px}.intro b{font-size:20px;margin-bottom:6px}.intro p{font-size:16px;line-height:1.4}}
+@media(max-width:600px){.me{--v:max(28svh,calc(100svh - min(25.5vw,19svh)*1.72 - 338px));--h:min(var(--v)/.4,800px);height:var(--h);bottom:calc(var(--v) - var(--h));right:auto;left:calc(52vw - var(--h)*.53);transform-origin:47% 60%}.sun{bottom:9svh;right:12vw;width:36svh}}
+@media(max-width:480px) and (max-height:740px){.me{--v:max(28svh,calc(100svh - min(25.5vw,19svh)*1.72 - 300px))}.intro b{font-size:20px;margin-bottom:6px}.intro p{font-size:16px;line-height:1.4}}
 @media(prefers-reduced-motion:reduce){.hero{height:100vh;height:100svh;min-height:600px}}
 </style>
 <header class="hero" id="top"><div class="stage">
@@ -66,27 +66,39 @@ img{display:block;max-width:100%;height:auto}
   <svg class="mesa" data-m="6" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#c3cde0" d="M0 150L88 146L104 120L262 114L276 142L291 165L398 168L424 131L520 137L608 133L622 158L641 182L758 178L784 112L870 104L958 110L973 134L990 152L1200 146V400H0Z"/></svg>
   <svg class="mesa" data-m="11" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#a6b5d0" d="M0 238L58 233L70 212L86 203L208 207L219 230L232 252L348 249L371 213L450 219L519 212L531 243L549 270L718 266L744 226L898 222L914 243L930 262L1200 256V400H0Z"/></svg>
   <svg class="mesa" data-m="18" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#8396b8" d="M0 300C60 285 100 290 150 300L172 283L332 279L360 318C460 325 560 330 700 318L1200 330V400H0Z"/></svg>
-  <img class="me" data-m="-12" src="img/sai.webp" width="1127" height="1016" alt="Sai Herng standing on a rocky canyon ledge in a black T-shirt and glasses">
+  <img class="me" data-m="-12" src="img/sai-1200.webp" srcset="img/sai-1200.webp 1200w, img/sai-2000.webp 2000w" sizes="(max-width:600px) 200vw, 62vw" width="2000" height="1771" alt="Sai Herng standing on a rocky canyon ledge in a black T-shirt and glasses">
   <div class="intro"><b>Software Engineer with a QA background</b><p>I build full-stack web applications with React, Next.js, Python and Django, and automate their testing with Playwright and Selenium. My QA experience comes from the games industry, where I test end to end, from in-game features to the backend services that support them.</p></div>
   <div class="ridge" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path fill="#15212e" d="M0 22C90 10 170 30 250 26C330 22 400 6 480 14C560 24 620 52 720 70C860 92 1020 100 1200 108V121H0Z"/></svg></div>
   <nav aria-label="Main"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <style>
-.work{margin-top:-60vh;margin-top:-60svh;position:relative;overflow:clip;background:var(--night);color:#eef3f8;padding-top:clamp(40px,6vw,80px)}
+.work{margin-top:-98vh;margin-top:-98svh;position:relative;overflow-x:clip;overflow-y:visible;background:var(--night);color:#eef3f8;padding-top:clamp(12px,2.4vw,36px)}
+.crest{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:13vh}
+@media(max-aspect-ratio:1/1){.crest{height:7vh}}
 .work .in{position:relative}
 .glow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;color:rgb(143,193,238)}
 .work h2{font-size:clamp(36px,7.4vw,108px);line-height:.94;letter-spacing:-.035em;max-width:11ch}
-.years{margin:clamp(36px,5vw,64px) 0 0}
-.track{position:relative;height:14px;background:#26374a}
-.track i{position:absolute;top:0;bottom:0;background:var(--sky);transform-origin:0 50%}
-.years div+div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:12px;font-weight:600}
-.years p{color:#b9c7d6;margin-top:6px}
+.years{margin-top:clamp(36px,5vw,64px)}
+.when{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,max-content);justify-content:space-between;gap:24px 28px;color:#c4d0dc}
+.when b{display:block;font:700 clamp(19px,1.5vw,22px)/1.3 Archivo,sans-serif;letter-spacing:-.015em;color:#54d400;margin-bottom:4px}
+.when li{transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1),clip-path .7s cubic-bezier(.2,.8,.2,1);clip-path:inset(-4px -4px -4px -4px)}
+.when li.wait{opacity:0;transform:translateY(22px);clip-path:inset(-4px 100% -4px -4px)}
+.when .edu b{color:var(--sky)}.when .own b{color:#ffb38a}
+.ruler{display:flex}.ruler div{flex:1;border-left:1px solid #3a4b5d}
+.ruler span{display:flex;align-items:flex-end;height:clamp(64px,7vw,96px);gap:clamp(1px,.16vw,3px);padding:0 clamp(1px,.16vw,3px)}
+.ruler i{flex:1;height:100%;background:#3a4f66;transform:scaleY(.2);transform-origin:50% 100%;transition:transform .5s cubic-bezier(.2,1.5,.4,1),background-color .25s}
+.ruler i.on{background:#54d400;transform:none}.ruler i.edu.on{background:var(--sky)}.ruler i.own.on{background:#ffb38a}
+.ruler small{display:block;padding:8px 0 0 6px;font-size:14px;color:#b9c7d6}
+@media(max-width:1180px){.when{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.when{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media(max-width:480px){.ruler small{font-size:13px;padding-left:3px}}
 .bugs{margin-top:clamp(80px,11vw,160px)}
 .say{display:grid;grid-template-columns:max-content minmax(0,30ch);justify-content:start;align-items:end;gap:8px clamp(20px,3vw,44px);margin-bottom:24px}
 .say b{font:800 clamp(72px,15vw,220px)/.76 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
 .say p{font-size:clamp(17px,1.6vw,21px);line-height:1.35;color:#c4d0dc}
-.bugs b{color:#ff7a62;min-width:2.72em}#bugs{display:block;width:100%}
+.bugs b{color:#ff7a62;min-width:2.72em}#bugs{display:block;margin:auto}
+@media(min-width:901px){.bugs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}.bugs .say{grid-template-columns:minmax(0,1fr);gap:28px;margin:0}.bugs b{font-size:clamp(72px,14.5vw,210px)}}
 .cut{margin-top:clamp(80px,11vw,160px)}.cut b{color:var(--sky)}
 .bar{position:relative;height:clamp(52px,6vw,84px);background:#26374a;margin-top:10px}
 .bar i{display:block;width:25%;height:100%;background:var(--sky)}
@@ -104,11 +116,17 @@ img{display:block;max-width:100%;height:auto}
 @media(prefers-reduced-motion:reduce){.work{margin-top:0}}
 @media(max-width:700px){.say{grid-template-columns:minmax(0,1fr)}.say{gap:18px}}
 </style>
-<section class="band work" id="work"><canvas class="glow" aria-hidden="true"></canvas><div class="in">
+<section class="band work" id="work"><svg class="crest" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#15212e" d="M0 22C90 10 170 30 250 26C330 22 400 6 480 14C560 24 620 52 720 70C860 92 1020 100 1200 108V121H0Z"/></svg><canvas class="glow" aria-hidden="true"></canvas><div class="in">
   <h2>Software Test Engineer at SciPlay</h2>
-  <div class="years"><div class="track" aria-hidden="true"><i style="left:1%;width:32%"></i><i style="left:85.4%;width:14.6%"></i></div>
-    <div><span>February 2019 to August 2021</span><span>November 2025 to present</span></div><p>Cedar Falls, Iowa</p></div>
-  <div class="bugs"><div class="say"><b id="n">900+</b><p>bugs found and logged in Jira, many of them high or critical severity</p></div><canvas id="bugs" role="img" aria-label="A field of 900 characters, one for each bug"></canvas></div>
+  <div class="years">
+    <div class="ruler" id="ruler" aria-hidden="true"></div>
+    <ul class="when">
+      <li><b>February 2019 to August 2021</b>SciPlay, Cedar Falls, Iowa</li>
+      <li class="own"><b>August 2021 to 2022</b>Freelance Software Developer</li>
+      <li class="edu"><b>2022 to May 2025</b>Master’s in Computer Science<br>California State University, Fullerton</li>
+      <li><b>November 2025 to Present</b>SciPlay, Cedar Falls, Iowa</li>
+    </ul></div>
+  <div class="bugs"><div class="say"><b id="n">900+</b><p>software bugs found and logged in Jira, many of them critical or blocker severity</p></div><div class="nest"><canvas id="bugs" role="img" aria-label="A beetle made from 900 copies of the character for bug, 虫"></canvas></div></div>
   <div class="cut"><div class="say"><b>75%</b><p>less manual test time after adding Playwright to automate regressions</p></div>
     <div class="bar" aria-hidden="true"><i id="cut"></i></div><p class="key">Manual test time, before and after</p></div>
   <div class="tasks"><ul class="duties">
@@ -150,23 +168,28 @@ img{display:block;max-width:100%;height:auto}
     <article class="panel" style="--c:#161c47;--t:#fff;--hi:#3d55c4"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>CitySchool Education</h3><p>A responsive, content-managed school website with a blog and a career application page.</p><p class="tech">Django, Wagtail CMS, Bootstrap</p>
       <div class="go"><a href="https://saiherng.pythonanywhere.com/">Visit the CitySchool site</a></div></div>
       <div class="shot"><img src="img/cityschool.webp" width="1385" height="865" alt="Home page of the CitySchool website with student photos in coloured shapes"></div></div></article>
+    <article class="panel" style="--c:#6a0d9a;--t:#fff;--hi:#a63fd8"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>ShweDenti dental website</h3><p>A responsive site for a dental company, with an order form for custom dental supplies and an online store built on the Reflow API.</p><p class="tech">Django, Wagtail CMS, Bootstrap</p>
+      <div class="go"><a href="https://myanmar-dental.com">Visit myanmar-dental.com</a></div></div>
+      <div class="shot"><img src="img/dental.webp" width="1254" height="784" alt="Home page of the ShweDenti dental website"></div></div></article>
     <article class="panel" style="--c:#ff8a3d;--t:#15212e;--hi:#ffc79f"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>GameBase</h3><p>A game directory for any platform. Search by title, genre or platform, with data from the rawg.io API.</p><p class="tech">React, TypeScript, Vite, Chakra UI</p>
       <div class="go"><a href="https://gamebase-sai-herng.vercel.app/">Open GameBase</a><a href="https://github.com/saiherng/gamebase">Code</a></div></div>
       <div class="shot"><img src="img/gamebase.webp" width="1254" height="784" alt="GameBase game directory with search, genre list and game cards"></div></div></article>
+    <article class="panel" style="--c:#dcb163;--t:#2a1210;--hi:#f4d79b"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>SweetDude Coffee &amp; Café</h3><p>A website for a café in Clive, Iowa, with the menu, photos, directions and opening hours that show when the café is next open.</p><p class="tech">HTML, CSS, JavaScript</p>
+      <div class="go"><a href="https://saiherng.tech/sweet-dude/">Visit the SweetDude site</a></div></div>
+      <div class="shot"><img src="img/sweetdude.webp" width="1254" height="784" alt="Home page of the SweetDude café website with crepes, waffles and an iced coffee on red"></div></div></article>
+    <article class="panel" style="--c:#1c1213;--t:#fff;--hi:#cf202c"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Intel-Bridge Education</h3><p>A redesign for IBE, a study-abroad advisory that helps students from Myanmar. A world map traces routes to nine countries, and visitors can search partner schools.</p><p class="tech">HTML, CSS, JavaScript</p>
+      <div class="go"><a href="https://saiherng.tech/ibe/">Visit the IBE redesign</a></div></div>
+      <div class="shot"><img src="img/ibe.webp" width="1254" height="784" alt="Home page of the Intel-Bridge Education redesign with an illustrated bridge between a golden pagoda and a city skyline"></div></div></article>
     <article class="panel" style="--c:#bfe3ea;--t:#15212e;--hi:#7cc3d1"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Project Tracker</h3><p>A full-stack app for tracking project issues, with Google sign-in through OAuth and a Prisma data layer.</p><p class="tech">Next.js, React, Tailwind CSS, Radix UI, Prisma, Postgres</p>
       <div class="go"><a href="https://project-tracker-sai-herng.vercel.app/">Open Project Tracker</a><a href="https://github.com/saiherng/project-tracker">Code</a></div></div>
       <div class="shot"><img src="img/tracker.webp" width="1254" height="784" alt="Project Tracker dashboard with issue counts, a bar chart and a list of latest issues"></div></div></article>
     <article class="panel" style="--c:#4a4036;--t:#fff;--hi:#8d7459"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>Lu Cosmetics receivables</h3><p>Tracks invoices and payment collection for a finance team. It cut manual reconciliation time by 45% and made cash flow easier to see.</p><p class="tech">Next.js, React, Tailwind CSS, PostgreSQL on Supabase</p>
       <div class="go"><a href="https://receivables-app.vercel.app/">Open the receivables app</a></div></div>
       <div class="shot"><img src="img/receivables.webp" width="1254" height="784" alt="Sign-in screen of the receivables app"></div></div></article>
-    <article class="panel" style="--c:#6a0d9a;--t:#fff;--hi:#a63fd8"><canvas class="glow" aria-hidden="true"></canvas><div class="in2"><div><h3>ShweDenti dental website</h3><p>A responsive site for a dental company, with an order form for custom dental supplies and an online store built on the Reflow API.</p><p class="tech">Django, Wagtail CMS, Bootstrap</p>
-      <div class="go"><a href="https://myanmar-dental.com">Visit myanmar-dental.com</a></div></div>
-      <div class="shot"><img src="img/dental.webp" width="1254" height="784" alt="Home page of the ShweDenti dental website"></div></div></article>
   </div>
   <div class="band more" id="more"><canvas class="glow" aria-hidden="true"></canvas><div class="in">
     <article class="row"><div><h3>FLAIR compiler</h3><p class="tech">Python, TM assembly</p></div><p>Translates the FLAIR language to machine code. The scanner, parser and semantic analyzer build an abstract syntax tree that feeds the code generator.</p><div class="go"><a href="https://github.com/saiherng/FLAIR-Compilers" aria-label="Code for the FLAIR compiler">Code</a></div></article>
     <article class="row"><div><h3>Inventory prediction</h3><p class="tech">Python, ARIMA, SARIMA</p></div><p>Forecasts stock and sales with time series models, using large preprocessed datasets to find the best inventory levels.</p><div class="go"><a href="https://github.com/saiherng/machine-learning" aria-label="Code for inventory prediction">Code</a></div></article>
-    <article class="row"><div><h3>E-commerce app</h3><p class="tech">Python, Flask, SQLite, Bootstrap</p></div><p>Helps vendors sell products online, with a Flask backend whose API routes are secured by JSON Web Tokens.</p><div class="go"><a href="https://github.com/saiherng/ecommerce" aria-label="Code for the e-commerce app">Code</a></div></article>
     <article class="row"><div><h3>Medical referral system</h3><p class="tech">PHP, MySQL, Bootstrap</p></div><p>Lets doctors and healthcare providers schedule meetings and exchange referrals, with hashed passwords and user sessions.</p><div class="go"><a href="https://github.com/saiherng/medicalreferral" aria-label="Code for the medical referral system">Code</a></div></article>
   </div></div>
 </section>
@@ -284,24 +307,49 @@ img{display:block;max-width:100%;height:auto}
 { // Scroll scenes. Every frame reads one eased scroll position and places everything from it.
   const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)');
   const cl=v=>Math.max(0,Math.min(1,v)),out=v=>1-(1-v)**3;
-  const hero=$('.hero'),stage=$('.stage'),mesas=$$('.mesa'),me=$('.me'),sun=$('.sun'),name=$('.stage h1'),dusk=$('.dusk'),ridge=$('.ridge'),intro=$('.intro'),nav=$('.stage nav');
+  const hero=$('.hero'),stage=$('.stage'),mesas=$$('.mesa'),me=$('.me'),sun=$('.sun'),name=$('.stage h1'),dusk=$('.dusk'),intro=$('.intro'),nav=$('.stage nav');
   const panels=$$('.panel').map(e=>({e,box:e.querySelector('.in2'),h3:e.querySelector('h3'),img:e.querySelector('.shot img'),bars:[...e.querySelectorAll('.suite i')],ticks:[...e.querySelectorAll('.suite path')]}));
-  const spans=$$('.track i'),cut=$('#cut'),num=$('#n'),stretch=$$('[data-stretch]'),slide=$$('.duties h3,.row h3'),moon=$('.moon'),side=$('.side'),far=$$('[data-f]');
+  const cut=$('#cut'),num=$('#n'),stretch=$$('[data-stretch]'),slide=$$('.duties h3,.row h3'),moon=$('.moon'),side=$('.side'),far=$$('[data-f]');
   // Words of the tools sentence light up one by one
   const para=$('#words'),words=para.textContent.split(' ').map(t=>{const s=document.createElement('span');s.textContent=t;return s});
   para.replaceChildren(...words.flatMap((s,i)=>i?[' ',s]:[s]));
-  // 900 characters, one per bug
-  const cv=$('#bugs'),g=cv.getContext('2d'),chars='01アイウエカキクケサシスセタチツナニネハヒフホマミムモ{}<>=/;+*',field=Array.from({length:900},()=>chars[Math.random()*chars.length|0]);
-  let shown=-1,cw=0,n=0,cell=0;
+  // Timeline: one tick per month from 2019 to this year. Months at SciPlay (green), freelancing (peach) and in the master's program (blue) grow tall.
+  const ruler=$('#ruler'),now=new Date(),mon=(y,m)=>y*12+m,spans=[[mon(2019,2),mon(2021,8)],[mon(2021,9),mon(2021,12),'own'],[mon(2022,1),mon(2025,5),'edu'],[mon(2025,11),mon(now.getFullYear(),now.getMonth()+1)]],worked=[];
+  for(let y=2019;y<=now.getFullYear();y++){
+    const d=document.createElement('div'),row=document.createElement('span'),label=document.createElement('small');label.textContent=y;
+    for(let m=1;m<=12;m++){const t=document.createElement('i');row.append(t);const s=spans.find(([a,b])=>mon(y,m)>=a&&mon(y,m)<=b);if(s){t.className=s[2]||'';s.first??=worked.length;worked.push(t)}}
+    d.append(row,label);ruler.append(d);
+  }
+  const entries=$$('.when li');let lit=-1;const months=k=>{if(k===lit)return;lit=k;worked.forEach((t,i)=>t.classList.toggle('on',i<k));entries.forEach((e,i)=>e.classList.toggle('wait',k<=spans[i].first))}; // each entry appears as its first month lights up
+  // 900 characters, one per bug, arranged in the shape of a beetle
+  const cv=$('#bugs'),nest=$('.nest'),g=cv.getContext('2d'),BUG='虫',COLS=51,ROWS=56; // 虫 is the character for bug
+  const cells=(()=>{
+    const Q=8,o=document.createElement('canvas');o.width=COLS*Q;o.height=ROWS*Q;const c=o.getContext('2d',{willReadFrequently:true}),k=COLS*Q/100;c.scale(k,k);
+    c.lineCap=c.lineJoin='round';c.lineWidth=4.2;
+    const line=p=>{for(const f of [x=>x,x=>100-x]){c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(f(x),y):c.moveTo(f(x),y));c.stroke()}};
+    line([[36,42],[20,36],[13,20]]);line([[30,62],[11,60],[3,72]]);line([[34,84],[17,90],[11,107]]);
+    c.lineWidth=3;line([[46,14],[40,6],[30,3]]);
+    const oval=(x,y,a,b)=>{c.beginPath();c.ellipse(x,y,a,b,0,0,7);c.fill()};
+    oval(50,71,24,33);
+    c.globalCompositeOperation='destination-out';oval(50,33,21,14);c.fillRect(49,44,2,64);c.globalCompositeOperation='source-over';
+    oval(50,33,18,10.5);oval(50,17.5,9.5,7.5);
+    const d=c.getImageData(0,0,o.width,o.height).data,a=[];
+    for(let y=0;y<ROWS;y++)for(let x=0;x<COLS;x++){let v=0;for(let q=0;q<Q;q++)for(let r=0;r<Q;r++)v+=d[((y*Q+q)*o.width+x*Q+r)*4+3];a.push([x,y,v])}
+    a.sort((m,n)=>n[2]-m[2]);
+    // light the body first, then spread out to the legs and antennae
+    return a.slice(0,900).map(([x,y])=>[x,y,Math.hypot(x-25,(y-34)*.8)+Math.random()*5]).sort((m,n)=>m[2]-n[2]);
+  })();
+  let shown=-1,cw='',cell=0;
   const sizeBugs=()=>{
-    const w=cv.clientWidth;if(!w||w===cw)return;cw=w;n=w>640?50:25;cell=w/n;
-    const h=cell*900/n,q=Math.min(devicePixelRatio||1,2);cv.width=w*q;cv.height=h*q;cv.style.height=h+'px';g.scale(q,q);
-    g.font=`600 ${cell*.74}px ui-monospace,Menlo,Consolas,monospace`;g.textAlign='center';g.textBaseline='middle';shown=-1;
+    const w=nest.clientWidth,key=w+(w>560?'x'+innerHeight:'');if(!w||key===cw)return;cw=key;
+    cell=w>560||innerWidth>900?Math.min(w/COLS,innerHeight*(innerWidth>900?.8:.62)/ROWS):w/COLS;
+    const cwid=cell*COLS,h=cell*ROWS,q=Math.min(devicePixelRatio||1,3);cv.width=cwid*q;cv.height=h*q;cv.style.width=cwid+'px';cv.style.height=h+'px';g.scale(q,q);
+    g.font=`600 ${cell*.92}px 'PingFang SC','Hiragino Sans','Microsoft YaHei','Yu Gothic','Noto Sans CJK SC',sans-serif`;g.textAlign='center';g.textBaseline='middle';shown=-1;
   };
   const bugs=k=>{
     if(k===shown)return;
-    let a=shown<0?0:Math.min(k,shown),b=shown<0?900:Math.max(k,shown);shown=k;
-    for(let i=a;i<b;i++){const x=i%n*cell,y=(i/n|0)*cell;g.clearRect(x,y,cell,cell);g.fillStyle=i<k?'#ff7a62':'#31465c';g.fillText(field[i],x+cell/2,y+cell/2)}
+    const a=shown<0?0:Math.min(k,shown),b=shown<0?900:Math.max(k,shown);shown=k;
+    for(let i=a;i<b;i++){const x=cells[i][0]*cell,y=cells[i][1]*cell;g.clearRect(x,y,cell,cell);g.fillStyle=i<k?'#ff7a62':'#31465c';g.fillText(BUG,x+cell/2,y+cell/2)}
     num.textContent=k>=900?'900+':k;
   };
   // Positions are measured with sticky panels taken as if they were not stuck
@@ -310,31 +358,31 @@ img{display:block;max-width:100%;height:auto}
   const measure=()=>{
     sizeBugs();H=innerHeight;heroLen=Math.max(1,hero.offsetHeight-stage.offsetHeight);
     panels.forEach(p=>{p.e.style.position='';if(p.e.offsetHeight>H+2)p.e.style.position='relative'}); // too tall to pin
-    for(const e of [...spans,side,cut,cv,para,...stretch,...slide])at.set(e,[abs(e),e.offsetHeight]);
+    for(const e of [ruler,side,cut,para,...stretch,...slide])at.set(e,[abs(e),e.offsetHeight]);
+    at.set(cv,[abs(nest),cv.offsetHeight]);
     let y=abs($('#panels'));tops=panels.map(p=>{const t=y;y+=p.e.offsetHeight;return t});
     at.set(moon,[abs($('#contact')),$('#contact').offsetHeight]);ask();
   };
   let y=scrollY,aim=0,mx=0,on=0;
   // 0 when the element's top is at `from` of the screen height, 1 when it reaches `to`
   const go=(e,from,to)=>{const[t]=at.get(e);return cl((y+H*from-t)/(H*(from-to)))};
-  const rest=()=>{bugs(900);$$('[data-m],.ridge,.intro,.in2,.panel h3,.shot img,.suite i,.track i,#cut,.duties h3,.row h3,.moon,[data-f]').forEach(e=>e.style.transform='');words.forEach(s=>s.style.opacity='');stretch.forEach(e=>e.style.fontStretch='');$$('.suite path').forEach(e=>e.style.strokeDashoffset='');dusk.style.opacity='';cut.style.width='';intro.style.opacity='';nav.style.color=''};
+  const rest=()=>{months(worked.length);bugs(900);$$('[data-m],.ridge,.intro,.in2,.panel h3,.shot img,.suite i,#cut,.duties h3,.row h3,.moon,[data-f]').forEach(e=>e.style.transform='');words.forEach(s=>s.style.opacity='');stretch.forEach(e=>e.style.fontStretch='');$$('.suite path').forEach(e=>e.style.strokeDashoffset='');dusk.style.opacity='';cv.style.transform='';cut.style.width='';intro.style.opacity='';nav.style.color=''};
   const draw=()=>{
     on=0;if(still.matches){rest();return}
     y+=(scrollY-y)*.16;if(Math.abs(scrollY-y)<.3)y=scrollY;
     mx+=(aim-mx)*.08;if(Math.abs(aim-mx)<.002)mx=aim;
     const m=e=>(+e.dataset.m*mx).toFixed(1);
-    if(y<hero.offsetHeight){ // sun and name set behind the canyon, night falls, the ridge rises
-      const p=cl(y/heroLen),r=cl((p-.25)/.75);
+    if(y<hero.offsetHeight){ // sun and name set behind the canyon, night falls; the next section rides up on its own ridge
+      const p=cl(y/heroLen);
       sun.style.transform=`translate3d(${m(sun)}px,${p*52}vh,0)`;
       name.style.transform=`translate3d(${m(name)}px,${p*62}vh,0)`;
       dusk.style.opacity=cl(p*1.35);
       mesas.forEach((e,i)=>e.style.transform=`translate3d(${m(e)}px,0,0) scale(${1+p*(.12+i*.14)})`);
       me.style.transform=`translate3d(${m(me)}px,${p*6}vh,0) scale(${1+p*.38})`;
       intro.style.transform=`translate3d(0,${-p*34}vh,0)`;intro.style.opacity=cl(1.15-p*6);nav.style.color=p>.3?'#fff':'';
-      ridge.style.transform=`translate3d(0,${-r*102}vh,0)`;
     }
-    spans.forEach((e,i)=>e.style.transform=`scaleX(${out(cl(go(e,.95,.45)*2-i*.8))})`);
-    bugs(Math.round(go(cv,1,.5)*900));
+    months(Math.round(go(ruler,.72,.32)*worked.length));
+    const be=Math.max(.1,Math.min(.38,(H-at.get(cv)[1])/H*.9)),bk=go(cv,be+.36,be);bugs(Math.round(bk*900));cv.style.transform=`rotate(${(14-bk*22).toFixed(2)}deg)`;
     cut.style.width=100-75*out(go(cut,.85,.35))+'%';
     const k0=go(side,.95,.4);side.querySelectorAll('i').forEach((b,j)=>{const q=cl((k0-j*.27)/.44);b.style.transform=`scaleX(${q})`;side.querySelectorAll('path')[j].style.strokeDashoffset=1-cl((q-.8)/.2)});
     stretch.forEach(e=>e.style.fontStretch=62+63*out(go(e,1,.35))+'%');
