@@ -403,7 +403,7 @@ img{display:block;max-width:100%;height:auto}
       if(p.img)p.img.style.transform=`perspective(1400px) translate3d(${((1-k)*16).toFixed(2)}%,${((1-k)*18).toFixed(2)}%,0) rotateY(${(-(1-k)*38).toFixed(2)}deg) rotateZ(${((1-k)*7).toFixed(2)}deg)`;
       p.bars.forEach((b,j)=>{const q=cl((e-.35-j*.14)/.32);b.style.transform=`scaleX(${q})`;p.ticks[j].style.strokeDashoffset=1-cl((q-.8)/.2)});
     });
-    const w=go(para,.9,.3)*1.05*words.length;words.forEach((s,i)=>s.style.opacity=(.2+.8*cl(w-i)).toFixed(2));
+    const w=go(para,.95,.5)*1.05*words.length;words.forEach((s,i)=>s.style.opacity=(.2+.8*cl(w-i)).toFixed(2));
     const[ft,fh]=at.get(moon),f=cl((y+H-ft)/fh);
     moon.style.transform=`translate3d(0,${((1-out(f))*70).toFixed(1)}vh,0)`;
     far.forEach(e=>e.style.transform=`translate3d(0,${((1-f)*e.dataset.f).toFixed(1)}px,0)`);
