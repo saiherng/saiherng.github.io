@@ -195,13 +195,22 @@ img{display:block;max-width:100%;height:auto}
 </section>
 
 <style>
-.tools{background:#fbdcc8;color:#15212e}
-.tools p{max-width:none;font:700 clamp(27px,4.7vw,72px)/1.1 Archivo,sans-serif;font-stretch:108%;letter-spacing:-.03em}
-.tools h2{font:600 clamp(18px,1.6vw,22px)/1.3 "Instrument Sans",system-ui,sans-serif;letter-spacing:0;margin-bottom:24px}
+.tools{background:#fbdcc8;color:#15212e;overflow:clip}
+.tools h2{font-size:clamp(52px,11vw,180px)}
+.kit{margin:clamp(32px,4.5vw,64px) 0 0}
+.kit div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px clamp(18px,2.4vw,38px);position:relative;padding:clamp(16px,1.8vw,26px) 0 clamp(16px,1.8vw,26px) clamp(130px,17vw,240px);border-top:2px solid #15212e}
+.kit dt{position:absolute;left:0;font-weight:600;font-size:clamp(16px,1.3vw,19px);line-height:clamp(32px,3.6vw,52px)}
+.kit dd{margin:0;font:700 clamp(23px,2.9vw,42px)/1.25 Archivo,sans-serif;font-stretch:108%;letter-spacing:-.03em;white-space:nowrap}
+@media(max-width:600px){.kit div{padding-left:0}.kit dt{position:static;width:100%;line-height:1.3}}
 </style>
 <section class="band tools" id="tools"><div class="in">
-  <h2>Tools I work with</h2>
-  <p id="words">I test with Playwright, Selenium, PyTest, Postman, Charles Proxy and Jira. I build interfaces in React, Next.js, TypeScript, Tailwind CSS and Bootstrap. Behind them I use Python, Django, Flask, Prisma and PHP. The data sits in PostgreSQL, Supabase, MySQL or SQLite.</p>
+  <h2 class="wide" data-stretch>Tools</h2>
+  <dl class="kit" id="words">
+    <div><dt>Testing</dt><dd>Playwright</dd><dd>Selenium</dd><dd>PyTest</dd></div>
+    <div><dt>Front end</dt><dd>React</dd><dd>Next.js</dd><dd>TypeScript</dd><dd>Three.js</dd><dd>Tailwind CSS</dd><dd>Bootstrap</dd></div>
+    <div><dt>Back end</dt><dd>Python</dd><dd>Django</dd><dd>Flask</dd><dd>PHP</dd><dd>Prisma</dd><dd>Payload CMS</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL</dd><dd>Supabase</dd><dd>MySQL</dd><dd>SQLite</dd></div>
+  </dl>
 </div></section>
 
 <style>
@@ -310,9 +319,8 @@ img{display:block;max-width:100%;height:auto}
   const hero=$('.hero'),stage=$('.stage'),mesas=$$('.mesa'),me=$('.me'),sun=$('.sun'),name=$('.stage h1'),dusk=$('.dusk'),intro=$('.intro'),nav=$('.stage nav');
   const panels=$$('.panel').map(e=>({e,box:e.querySelector('.in2'),h3:e.querySelector('h3'),img:e.querySelector('.shot img'),bars:[...e.querySelectorAll('.suite i')],ticks:[...e.querySelectorAll('.suite path')]}));
   const cut=$('#cut'),num=$('#n'),stretch=$$('[data-stretch]'),slide=$$('.duties h3,.row h3'),moon=$('.moon'),side=$('.side'),far=$$('[data-f]');
-  // Words of the tools sentence light up one by one
-  const para=$('#words'),words=para.textContent.split(' ').map(t=>{const s=document.createElement('span');s.textContent=t;return s});
-  para.replaceChildren(...words.flatMap((s,i)=>i?[' ',s]:[s]));
+  // Tool names light up one by one
+  const para=$('#words'),words=$$('#words dd');
   // Timeline: one tick per month from 2019 to this year. Months at SciPlay (green), freelancing (peach) and in the master's program (blue) grow tall.
   const ruler=$('#ruler'),now=new Date(),mon=(y,m)=>y*12+m,spans=[[mon(2019,2),mon(2021,8)],[mon(2021,9),mon(2021,12),'own'],[mon(2022,1),mon(2025,5),'edu'],[mon(2025,11),mon(now.getFullYear(),now.getMonth()+1)]],worked=[];
   for(let y=2019;y<=now.getFullYear();y++){
